@@ -1,0 +1,1 @@
+Version initiale 1.0.0 : Pavé tactile SKU hors ligne à un pouce, thermomètre de seuil de rentabilité en Canvas, répartition espèces/carte, export CSV et texte, widget Glance et BoothTally Pro avec conseiller Gemini 2.5 Flash, PDF de saison et synchronisation cloud optionnelle.

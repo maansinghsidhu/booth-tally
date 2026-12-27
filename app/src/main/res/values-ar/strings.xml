@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">عداد بوث تالي المباشر</string>
+    <string name="widget_description">يعرض إجمالي المبيعات المباشرة وتقدم نقطة التعادل للبسطة من شاشتك الرئيسية.</string>
+    <string name="widget_tap_to_open">انقر لتسجيل مبيعات البسطة</string>
+    <string name="widget_gross_label">الإجمالي</string>
+    <string name="widget_to_breakeven">حتى التعادل</string>
+    <string name="widget_net_profit">صافي الربح</string>
+
+    <string name="shortcut_tap_pad_short">لوحة النقر</string>
+    <string name="shortcut_tap_pad_long">فتح لوحة نقر البسطة</string>
+    <string name="shortcut_breakeven_short">نقطة التعادل</string>
+    <string name="shortcut_breakeven_long">عرض مقياس التعادل</string>
+    <string name="shortcut_export_short">تصدير CSV</string>
+    <string name="shortcut_export_long">تصدير دفتر السوق</string>
+
+    <string name="nav_tap_pad">لوحة النقر</string>
+    <string name="nav_breakeven">التعادل</string>
+    <string name="nav_stock_fair">المخزون والمعرض</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="ribbon_gross_sales">إجمالي المبيعات</string>
+    <string name="ribbon_to_breakeven">حتى التعادل</string>
+    <string name="ribbon_net_profit">صافي الربح</string>
+    <string name="ribbon_fee_covered">الرسوم مغطاة</string>
+    <string name="ribbon_cogs_covered">تكلفة البضاعة مغطاة</string>
+    <string name="ribbon_profit_zone">منطقة الربح</string>
+
+    <string name="tender_cash">نقدي</string>
+    <string name="tender_card">بطاقة</string>
+    <string name="tender_venmo">فينمو / QR</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">جاهز بدون إنترنت 100%</string>
+    <string name="tap_pad_undo_last">تراجع عن الأخير</string>
+    <string name="tap_pad_recent_sale">آخر نقرة: %1$s</string>
+    <string name="tap_pad_stock_left">متبقي %1$d</string>
+    <string name="tap_pad_sold_out">نفذت الكمية</string>
+    <string name="tap_pad_low_stock">مخزون منخفض</string>
+    <string name="tap_pad_sold_count">تم بيع %1$d</string>
+    <string name="tap_pad_add_sku">إضافة بلاطة منتج</string>
+    <string name="tap_pad_empty_title">لا توجد بلاطات منتجات على لوحة البسطة هذه</string>
+    <string name="tap_pad_empty_body">أضف منتجاتك المصنوعة يدوياً مع سعر التجزئة والتكلفة لبدء النقر بالإبهام الواحد.</string>
+    <string name="tap_pad_quick_sale">بيع مخصص</string>
+    <string name="tap_pad_search_hint">تصفية منتجات البسطة</string>
+
+    <string name="gauge_title">ميزان حرارة نقطة تعادل رسوم البسطة</string>
+    <string name="gauge_zone_fee">المنطقة 1: تغطية رسوم البسطة والسفر</string>
+    <string name="gauge_zone_cogs">المنطقة 2: تغطية تكاليف المنتجات والرسوم</string>
+    <string name="gauge_zone_profit">المنطقة 3: صافي أرباح البسطة</string>
+    <string name="gauge_milestone_fee">الرسوم</string>
+    <string name="gauge_milestone_cogs">التكلفة</string>
+    <string name="gauge_milestone_profit">الربح</string>
+
+    <string name="pnl_breakdown_title">دفتر أرباح وخسائر يوم السوق</string>
+    <string name="pnl_gross_sales">إجمالي المبيعات (%1$d نقرة)</string>
+    <string name="pnl_item_cogs">تكلفة المنتجات</string>
+    <string name="pnl_booth_fee">رسوم مساحة البسطة</string>
+    <string name="pnl_travel_expense">تكاليف السفر والإقامة</string>
+    <string name="pnl_card_fees">رسوم معالجة البطاقات</string>
+    <string name="pnl_net_profit">صافي ربح البسطة</string>
+    <string name="pnl_est_sales_tax">ضريبة المبيعات التقديرية (%1$s)</string>
+
+    <string name="tender_split_title">تفصيل وسائل الدفع</string>
+    <string name="velocity_title">سرعة بيع المنتجات</string>
+    <string name="velocity_rate">%1$s / ساعة</string>
+    <string name="velocity_sell_through" formatted="false">تم بيع %1$d%%</string>
+    <string name="velocity_empty">انقر على مبيعاتك الأولى لمشاهدة سرعة البيع المباشرة في الساعة.</string>
+
+    <string name="export_section_title">تصدير تسوية نهاية اليوم</string>
+    <string name="export_csv_button">تصدير دفتر CSV</string>
+    <string name="export_text_button">مشاركة ملخص نصي</string>
+    <string name="export_pdf_button">ملف PDF لأرباح الموسم (برو)</string>
+    <string name="export_success">التصدير جاهز للمشاركة: %1$s</string>
+    <string name="export_error">تعذرสร้าง إنشاء ملف التصدير. يرجى المحاولة مرة أخرى.</string>
+
+    <string name="fair_section_title">معرض السوق النشط</string>
+    <string name="fair_switch_button">تبديل المعرض</string>
+    <string name="fair_new_button">معرض جديد</string>
+    <string name="fair_edit_costs">تعديل تكاليف البسطة</string>
+    <string name="fair_booth_fee_label">رسوم البسطة ($)</string>
+    <string name="fair_travel_label">تكاليف السفر ($)</string>
+    <string name="fair_card_fee_label" formatted="false">رسوم البطاقة (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">ضريبة المبيعات (%)</string>
+    <string name="fair_hours_label">ساعات فتح البسطة</string>
+    <string name="fair_name_label">اسم معرض السوق</string>
+    <string name="fair_location_label">المكان أو المدينة</string>
+
+    <string name="sku_catalog_title">مخزون البسطة والخيارات</string>
+    <string name="sku_name_label">اسم المنتج</string>
+    <string name="sku_code_label">رمز المنتج</string>
+    <string name="sku_variant_label">الخيار (الحجم / اللون)</string>
+    <string name="sku_price_label">سعر التجزئة ($)</string>
+    <string name="sku_cogs_label">تكلفة الوحدة ($)</string>
+    <string name="sku_wholesale_label">سعر الجملة ($)</string>
+    <string name="sku_stock_label">المخزون على الطاولة</string>
+    <string name="sku_low_threshold_label">تنبيه انخفاض المخزون عند</string>
+    <string name="sku_restock_plus_five">+5 مخزون</string>
+    <string name="sku_delete_confirm_title">إزالة بلاطة المنتج؟</string>
+    <string name="sku_delete_confirm_body">إزالة %1$s تخفيه من لوحة النقر مع الاحتفاظ بإجماليات الدفتر السابقة سليمة.</string>
+
+    <string name="ai_advisor_title">مستشار جيميني لإعادة التخزين وتسعير المنتجات</string>
+    <string name="ai_advisor_subtitle">يقوم بتحليل سرعة بيع المنتجات وصورة تخطيط البسطة لتحديد أولويات إعادة التخزين وتوصيات الأسعار.</string>
+    <string name="ai_pick_photo">اختر صورة البسطة</string>
+    <string name="ai_photo_attached">تم إرفاق صورة البسطة</string>
+    <string name="ai_run_analysis">تحليل أداء السوق</string>
+    <string name="ai_running">جاري تحليل سرعة البسطة…</string>
+    <string name="ai_pro_badge">برو</string>
+    <string name="ai_offline_mode_note">استشارات حتمية جاهزة بدون شبكة محمول.</string>
+
+    <string name="pro_banner_title">فتح نسخة BoothTally Pro</string>
+    <string name="pro_banner_subtitle">مستشار الصور وإعادة التخزين من جيميني، مزامنة المعارض المتعددة، ملف PDF لأرباح الموسم ومعارض غير محدودة.</string>
+    <string name="pro_status_active">نسخة برو نشطة</string>
+    <string name="pro_status_free">النسخة المجانية بدون إنترنت</string>
+    <string name="pro_upgrade_cta">الترقية إلى برو</string>
+    <string name="pro_restore_purchases">استعادة المشتريات</string>
+    <string name="pro_plan_monthly">الباقة الشهرية</string>
+    <string name="pro_plan_yearly">الباقة السنوية — الأفضل قيمة</string>
+    <string name="pro_plan_lifetime">فتح مدى الحياة</string>
+    <string name="pro_price_monthly_default">$3.99 / شهرياً</string>
+    <string name="pro_price_yearly_default">$24.99 / سنوياً</string>
+    <string name="pro_price_lifetime_default">$49.99 دفعة واحدة</string>
+    <string name="pro_pending_notice">عملية الشراء بانتظار التأكيد من متجر جوجل بلاي.</string>
+    <string name="pro_feature_ai">مستشار الصور وإعادة التخزين Gemini 2.5 Flash</string>
+    <string name="pro_feature_sync">مزامنة سحابية عبر جوجل لأجهزة المساعدين المتعددة</string>
+    <string name="pro_feature_pdf">ملف PDF لأرباح وضريبة المبيعات جاهز للمحاسب</string>
+    <string name="pro_feature_variants">معارض موسمية غير محدودة وهامش ربح الجملة</string>
+
+    <string name="settings_appearance_title">المظهر وإمكانية الوصول</string>
+    <string name="settings_dynamic_color">استخدام ألوان Material You الديناميكية</string>
+    <string name="settings_dynamic_color_desc">يتجاوز الألوان الافتراضية على أندرويد 12+.</string>
+    <string name="settings_sync_title">النسخ الاحتياطي السحابي ومزامنة البسطة الاختيارية</string>
+    <string name="settings_sync_desc" formatted="false">يعمل بدون إنترنت 100% بدون حساب. سجل الدخول بحساب جوجل لمزامنة مخزون برو عبر هواتف مساعديك.</string>
+    <string name="settings_sign_in_google">تسجيل الدخول باستخدام جوجل</string>
+    <string name="settings_sign_out">تسجيل الخروج</string>
+    <string name="settings_sync_now">مزامنة الآن</string>
+    <string name="settings_signed_in_as">مسجل الدخول باسم %1$s</string>
+    <string name="settings_sync_offline_fallback">المزامنة السحابية غير متوفرة بدون إنترنت أو في النسخة التجريبية.</string>
+    <string name="settings_backup_title">النسخ الاحتياطي والاستيراد المحلي</string>
+    <string name="settings_export_json">تصدير نسخة JSON الاحتياطية</string>
+    <string name="settings_import_json">استيراد نسخة JSON الاحتياطية</string>
+    <string name="settings_privacy_policy">سياسة الخصوصية</string>
+    <string name="settings_debug_pro_title">تصحيح / اختبار نسخة برو التجريبية</string>
+    <string name="settings_debug_pro_desc">معاينة ميزات برو محلياً للتحقق من الجودة قبل الشراء من جوجل بلاي.</string>
+
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="error_invalid_amount">أدخل رقماً صحيحاً غير سالباً.</string>
+    <string name="error_required_field">هذا الحقل مطلوب.</string>
+    <string name="season_summary_title">ملخص موسم المعارض المتعددة (برو)</string>
+</resources>

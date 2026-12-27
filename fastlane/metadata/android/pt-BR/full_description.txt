@@ -1,0 +1,20 @@
+Registre cada venda offline. Veja as taxas da sua barraca se pagarem em tempo real.
+
+O BoothTally foi desenvolvido para artesãos, ceramistas, fabricantes de velas, artistas e feirantes que precisam de um contador rápido e legível sob a luz do sol, funcionando em feiras sem sinal de celular, sem telas de login forçadas e sem anúncios.
+
+PRINCIPAIS RECURSOS (VERSÃO GRATUITA 100% OFFLINE)
+• Grade de toques de um polegar: Toque em blocos de SKU de alto contraste com confirmação tátil instantânea, contagem de estoque atômica e desfazer com 1 toque.
+• Termômetro de equilíbrio da barraca ao vivo: Acompanhe a taxa da barraca, despesas de viagem e custos unitários se quitarem em tempo real rumo à Zona de Lucro.
+• Dinheiro, Cartão e Pix/Venmo: Rastreia automaticamente as taxas de cartão enquanto mantém as vendas em dinheiro e Pix livres de tarifas.
+• Alertas de estoque baixo na mesa: Identifique itens acabando antes que sua exposição fique vazia.
+• Exportação de fechamento de dia: Compartilhe planilhas CSV compatíveis ou resumos em texto direto da barraca.
+• Widget na tela inicial e atalhos: Confira as vendas brutas e o saldo de equilíbrio sem abrir menus completos.
+
+BOOTH-TALLY PRO (ATUALIZAÇÃO OPCIONAL)
+• Consultor de reposição e preços Gemini 2.5 Flash: Analisa a velocidade de vendas (unidades/h) e uma foto opcional da mesa para sugerir prioridades de reposição e kits.
+• Sincronização de barraca em vários dispositivos: Backup opcional no Google para manter os celulares dos ajudantes sincronizados.
+• PDF de DRE de temporada e impostos: Relatório de lucratividade multifeira pronto para o contador.
+• Feiras de temporada e matriz de variantes ilimitadas: Monitore tamanhos, cores e margens de atacado em toda a sua temporada de feiras.
+
+PROMESSA DE PRIVACIDADE
+Zero anúncios, zero rastreadores, zero cadastros obrigatórios e zero permissões de execução invasivas.

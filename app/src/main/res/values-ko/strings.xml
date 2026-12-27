@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">BoothTally 라이브 카운터</string>
+    <string name="widget_description">홈 화면에서 실시간 총 매출과 부스 손익분기점 달성 현황을 보여줍니다.</string>
+    <string name="widget_tap_to_open">탭하여 부스 매출 기록</string>
+    <string name="widget_gross_label">총 매출</string>
+    <string name="widget_to_breakeven">손익분기까지</string>
+    <string name="widget_net_profit">순수익</string>
+
+    <string name="shortcut_tap_pad_short">탭 패드</string>
+    <string name="shortcut_tap_pad_long">부스 탭 패드 열기</string>
+    <string name="shortcut_breakeven_short">손익분기</string>
+    <string name="shortcut_breakeven_long">손익분기 게이지 보기</string>
+    <string name="shortcut_export_short">CSV 내보내기</string>
+    <string name="shortcut_export_long">마켓 장부 내보내기</string>
+
+    <string name="nav_tap_pad">탭 패드</string>
+    <string name="nav_breakeven">손익분기</string>
+    <string name="nav_stock_fair">재고 &amp; 페어</string>
+    <string name="nav_settings">설정</string>
+
+    <string name="ribbon_gross_sales">총 매출</string>
+    <string name="ribbon_to_breakeven">손익분기까지</string>
+    <string name="ribbon_net_profit">순수익</string>
+    <string name="ribbon_fee_covered">참가비 회수</string>
+    <string name="ribbon_cogs_covered">원가 회수</string>
+    <string name="ribbon_profit_zone">수익 구간</string>
+
+    <string name="tender_cash">현금</string>
+    <string name="tender_card">카드</string>
+    <string name="tender_venmo">Venmo / QR</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">100% 오프라인 지원</string>
+    <string name="tap_pad_undo_last">마지막 취소</string>
+    <string name="tap_pad_recent_sale">최근 탭: %1$s</string>
+    <string name="tap_pad_stock_left">잔여 %1$d개</string>
+    <string name="tap_pad_sold_out">품절</string>
+    <string name="tap_pad_low_stock">재고 부족</string>
+    <string name="tap_pad_sold_count">%1$d개 판매됨</string>
+    <string name="tap_pad_add_sku">SKU 타일 추가</string>
+    <string name="tap_pad_empty_title">이 부스 보드에 SKU 타일이 없습니다</string>
+    <string name="tap_pad_empty_body">핸드메이드 작품의 판매가와 원가를 입력하고 한 손가락 탭 판매 기록을 시작하세요.</string>
+    <string name="tap_pad_quick_sale">맞춤 판매</string>
+    <string name="tap_pad_search_hint">부스 SKU 검색</string>
+
+    <string name="gauge_title">부스비 손익분기 온도계</string>
+    <string name="gauge_zone_fee">구간 1: 부스비 &amp; 교통비 회수</string>
+    <string name="gauge_zone_cogs">구간 2: 상품 원가 &amp; 수수료 회수</string>
+    <string name="gauge_zone_profit">구간 3: 부스 순수익</string>
+    <string name="gauge_milestone_fee">부스비</string>
+    <string name="gauge_milestone_cogs">원가</string>
+    <string name="gauge_milestone_profit">수익</string>
+
+    <string name="pnl_breakdown_title">마켓 일일 손익 장부</string>
+    <string name="pnl_gross_sales">총 매출 (%1$d회 탭)</string>
+    <string name="pnl_item_cogs">상품 원가 (COGS)</string>
+    <string name="pnl_booth_fee">부스 임대료</string>
+    <string name="pnl_travel_expense">교통비 &amp; 숙박비</string>
+    <string name="pnl_card_fees">카드 결제 수수료</string>
+    <string name="pnl_net_profit">부스 순수익</string>
+    <string name="pnl_est_sales_tax">예상 판매세 (%1$s)</string>
+
+    <string name="tender_split_title">결제 수단 내역</string>
+    <string name="velocity_title">SKU 판매 속도</string>
+    <string name="velocity_rate">시간당 %1$s</string>
+    <string name="velocity_sell_through" formatted="false">%1$d%% 판매됨</string>
+    <string name="velocity_empty">첫 판매를 탭하여 시간당 판매 속도를 확인하세요.</string>
+
+    <string name="export_section_title">영업 마감 정산 내보내기</string>
+    <string name="export_csv_button">CSV 장부 내보내기</string>
+    <string name="export_text_button">텍스트 요약 공유</string>
+    <string name="export_pdf_button">시즌 손익 PDF (Pro)</string>
+    <string name="export_success">공유용 파일 준비 완료: %1$s</string>
+    <string name="export_error">내보내기 파일을 만들지 못했습니다. 다시 시도해주세요.</string>
+
+    <string name="fair_section_title">진행 중인 마켓 페어</string>
+    <string name="fair_switch_button">페어 전환</string>
+    <string name="fair_new_button">새 페어</string>
+    <string name="fair_edit_costs">부스 비용 편집</string>
+    <string name="fair_booth_fee_label">부스비 ($)</string>
+    <string name="fair_travel_label">교통비 ($)</string>
+    <string name="fair_card_fee_label" formatted="false">카드 수수료 (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">판매세 (%)</string>
+    <string name="fair_hours_label">부스 운영 시간</string>
+    <string name="fair_name_label">마켓 페어 이름</string>
+    <string name="fair_location_label">장소 또는 도시</string>
+
+    <string name="sku_catalog_title">부스 재고 &amp; 옵션</string>
+    <string name="sku_name_label">품목명</string>
+    <string name="sku_code_label">SKU 코드</string>
+    <string name="sku_variant_label">옵션 (사이즈 / 색상)</string>
+    <string name="sku_price_label">소비자가 ($)</string>
+    <string name="sku_cogs_label">단위 원가 COGS ($)</string>
+    <string name="sku_wholesale_label">도매가 ($)</string>
+    <string name="sku_stock_label">테이블 위 재고</string>
+    <string name="sku_low_threshold_label">재고 부족 알림 기준</string>
+    <string name="sku_restock_plus_five">재고 +5</string>
+    <string name="sku_delete_confirm_title">SKU 타일을 삭제하시겠습니까?</string>
+    <string name="sku_delete_confirm_body">%1$s을(를) 삭제해도 기존 장부 합계는 유지되며 탭 보드에서 숨겨집니다.</string>
+
+    <string name="ai_advisor_title">Gemini 재입고 &amp; 가격 어드바이저</string>
+    <string name="ai_advisor_subtitle">판매 속도와 부스 테이블 사진을 분석하여 재입고 순위와 번들 할인 제안을 제공합니다.</string>
+    <string name="ai_pick_photo">부스 사진 선택</string>
+    <string name="ai_photo_attached">부스 사진이 첨부되었습니다</string>
+    <string name="ai_run_analysis">마켓 성과 분석하기</string>
+    <string name="ai_running">부스 판매 속도 분석 중…</string>
+    <string name="ai_pro_badge">PRO</string>
+    <string name="ai_offline_mode_note">셀룰러 신호가 없는 곳에서도 오프라인 자율 분석을 지원합니다.</string>
+
+    <string name="pro_banner_title">BoothTally Pro 업그레이드</string>
+    <string name="pro_banner_subtitle">Gemini 사진 및 재입고 어드바이저, 멀티 기기 스톨 동기화, 시즌 손익 PDF 및 무제한 페어.</string>
+    <string name="pro_status_active">Pro 활성화됨</string>
+    <string name="pro_status_free">무료 오프라인 티어</string>
+    <string name="pro_upgrade_cta">Pro로 업그레이드</string>
+    <string name="pro_restore_purchases">구매 복원</string>
+    <string name="pro_plan_monthly">월간 구독</string>
+    <string name="pro_plan_yearly">연간 구독 — 최고 가성비</string>
+    <string name="pro_plan_lifetime">평생 소장</string>
+    <string name="pro_price_monthly_default">$3.99 / 월</string>
+    <string name="pro_price_yearly_default">$24.99 / 연</string>
+    <string name="pro_price_lifetime_default">$49.99 일시불</string>
+    <string name="pro_pending_notice">Google Play 구매 승인 대기 중입니다.</string>
+    <string name="pro_feature_ai">Gemini 2.5 Flash 부스 사진 &amp; 재입고 어드바이저</string>
+    <string name="pro_feature_sync">멀티 기기 스톨 도우미 Google 클라우드 동기화</string>
+    <string name="pro_feature_pdf">세무사 제출용 시즌 손익 &amp; 판매세 PDF</string>
+    <string name="pro_feature_variants">무제한 시즌 페어 &amp; 도매 마진 관리</string>
+
+    <string name="settings_appearance_title">외관 &amp; 접근성</string>
+    <string name="settings_dynamic_color">Material You 다이내믹 컬러 사용</string>
+    <string name="settings_dynamic_color_desc">Android 12 이상에서 기본 아티산 크래프트 &amp; 테라코타 팔레트를 대체합니다.</string>
+    <string name="settings_sync_title">선택적 클라우드 백업 &amp; 스톨 동기화</string>
+    <string name="settings_sync_desc" formatted="false">계정 없이 100% 오프라인 작동합니다. Google로 로그인하면 도우미 휴대전화 간에 Pro 재고를 동기화할 수 있습니다.</string>
+    <string name="settings_sign_in_google">Google로 로그인</string>
+    <string name="settings_sign_out">로그아웃</string>
+    <string name="settings_sync_now">지금 동기화</string>
+    <string name="settings_signed_in_as">%1$s(으)로 로그인됨</string>
+    <string name="settings_sync_offline_fallback">오프라인 상태이거나 미리 보기 빌드에서는 클라우드 동기를 사용할 수 없습니다.</string>
+    <string name="settings_backup_title">로컬 백업 &amp; 가져오기</string>
+    <string name="settings_export_json">JSON 백업 내보내기</string>
+    <string name="settings_import_json">JSON 백업 가져오기</string>
+    <string name="settings_privacy_policy">개인정보 처리방침</string>
+    <string name="settings_debug_pro_title">Pro 미리 보기 디버그 / 테스트</string>
+    <string name="settings_debug_pro_desc">Google Play 결제 전 로컬에서 Pro 기능을 미리 체험하고 QA 검증을 진행합니다.</string>
+
+    <string name="action_save">저장</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_close">닫기</string>
+    <string name="action_retry">재시도</string>
+    <string name="error_invalid_amount">0 이상의 유효한 숫자를 입력하세요.</string>
+    <string name="error_required_field">필수 입력 항목입니다.</string>
+    <string name="season_summary_title">멀티 페어 시즌 요약 (Pro)</string>
+</resources>

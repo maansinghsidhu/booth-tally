@@ -1,0 +1,1 @@
+İlk 1.0.0 sürümü: Çevrimdışı tek başparmak SKU satış paneli, canlı başa baş termometresi, Nakit/Kart/Venmo dağılımı, CSV dışa aktarımı, Jetpack Glance widget ve Gemini 2.5 Flash stok danışmanlı BoothTally Pro.

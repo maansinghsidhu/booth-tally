@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="shortcut_tap_pad"
+        android:shortcutLongLabel="@string/shortcut_tap_pad_long"
+        android:shortcutShortLabel="@string/shortcut_tap_pad_short">
+        <intent
+            android:action="com.northfield.boothtally.ACTION_TAP_PAD"
+            android:targetClass="com.northfield.boothtally.MainActivity"
+            android:targetPackage="com.northfield.boothtally" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="shortcut_breakeven"
+        android:shortcutLongLabel="@string/shortcut_breakeven_long"
+        android:shortcutShortLabel="@string/shortcut_breakeven_short">
+        <intent
+            android:action="com.northfield.boothtally.ACTION_BREAKEVEN"
+            android:targetClass="com.northfield.boothtally.MainActivity"
+            android:targetPackage="com.northfield.boothtally" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="shortcut_export_day"
+        android:shortcutLongLabel="@string/shortcut_export_long"
+        android:shortcutShortLabel="@string/shortcut_export_short">
+        <intent
+            android:action="com.northfield.boothtally.ACTION_EXPORT_LEDGER"
+            android:targetClass="com.northfield.boothtally.MainActivity"
+            android:targetPackage="com.northfield.boothtally" />
+    </shortcut>
+</shortcuts>

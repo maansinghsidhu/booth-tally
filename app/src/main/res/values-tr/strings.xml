@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">BoothTally Canlı Sayaç</string>
+    <string name="widget_description">Ana ekranınızdan brüt satışları ve başa baş ilerlemesini anında gösterir.</string>
+    <string name="widget_tap_to_open">Satış kaydetmek için dokun</string>
+    <string name="widget_gross_label">Brüt</string>
+    <string name="widget_to_breakeven">Başa Baş</string>
+    <string name="widget_net_profit">Net Kar</string>
+
+    <string name="shortcut_tap_pad_short">Dokunma Paneli</string>
+    <string name="shortcut_tap_pad_long">Stand Satış Panelini Aç</string>
+    <string name="shortcut_breakeven_short">Başa Baş</string>
+    <string name="shortcut_breakeven_long">Başa Baş Göstergesini Aç</string>
+    <string name="shortcut_export_short">CSV Aktar</string>
+    <string name="shortcut_export_long">Pazar Defterini Aktar</string>
+
+    <string name="nav_tap_pad">Satış Paneli</string>
+    <string name="nav_breakeven">Başa Baş</string>
+    <string name="nav_stock_fair">Stok &amp; Pazar</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <string name="ribbon_gross_sales">Brüt Satış</string>
+    <string name="ribbon_to_breakeven">Başa Baş Kalan</string>
+    <string name="ribbon_net_profit">Net Kar</string>
+    <string name="ribbon_fee_covered">Ücret Çıkarıldı</string>
+    <string name="ribbon_cogs_covered">Maliyet Çıkarıldı</string>
+    <string name="ribbon_profit_zone">Kar Bölgesi</string>
+
+    <string name="tender_cash">Nakit</string>
+    <string name="tender_card">Kart</string>
+    <string name="tender_venmo">Venmo / QR</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">%100 Çevrimdışı Hazır</string>
+    <string name="tap_pad_undo_last">Sonu Geri Al</string>
+    <string name="tap_pad_recent_sale">Son dokunuş: %1$s</string>
+    <string name="tap_pad_stock_left">%1$d kaldı</string>
+    <string name="tap_pad_sold_out">Tükendi</string>
+    <string name="tap_pad_low_stock">Azalan Stok</string>
+    <string name="tap_pad_sold_count">%1$d satıldı</string>
+    <string name="tap_pad_add_sku">SKU Kartı Ekle</string>
+    <string name="tap_pad_empty_title">Bu stant tahtasında henüz SKU kartı yok</string>
+    <string name="tap_pad_empty_body">Tek başparmakla satış kaydetmek için el yapımı ürünlerinizi perakende fiyatı ve maliyetiyle ekleyin.</string>
+    <string name="tap_pad_quick_sale">Özel Satış</string>
+    <string name="tap_pad_search_hint">Stant SKU\'larını filtrele</string>
+
+    <string name="gauge_title">Stant Ücreti Başa Baş Termometresi</string>
+    <string name="gauge_zone_fee">Bölge 1: Stant &amp; Yol Masrafı</string>
+    <string name="gauge_zone_cogs">Bölge 2: Ürün Maliyeti &amp; Komisyonlar</string>
+    <string name="gauge_zone_profit">Bölge 3: Net Stant Karı</string>
+    <string name="gauge_milestone_fee">Ücret</string>
+    <string name="gauge_milestone_cogs">Maliyet</string>
+    <string name="gauge_milestone_profit">Kar</string>
+
+    <string name="pnl_breakdown_title">Pazar Günü Gelir-Gider Defteri</string>
+    <string name="pnl_gross_sales">Brüt Satış (%1$d dokunuş)</string>
+    <string name="pnl_item_cogs">Ürün Maliyeti (COGS)</string>
+    <string name="pnl_booth_fee">Stant Kira Ücreti</string>
+    <string name="pnl_travel_expense">Yol &amp; Konaklama</string>
+    <string name="pnl_card_fees">Kart Komisyon Kesintisi</string>
+    <string name="pnl_net_profit">Net Stant Karı</string>
+    <string name="pnl_est_sales_tax">Tahmini KDV (%1$s)</string>
+
+    <string name="tender_split_title">Ödeme Yöntemi Dağılımı</string>
+    <string name="velocity_title">SKU Satış Hızı</string>
+    <string name="velocity_rate">%1$s / sa</string>
+    <string name="velocity_sell_through" formatted="false">%1$d%% satıldı</string>
+    <string name="velocity_empty">Canlı satış hızı için ilk satışınızı kaydedin.</string>
+
+    <string name="export_section_title">Gün Sonu Kapanış Raporu</string>
+    <string name="export_csv_button">CSV Defterini Aktar</string>
+    <string name="export_text_button">Metin Özetini Paylaş</string>
+    <string name="export_pdf_button">Sezon Gelir-Gider PDF (Pro)</string>
+    <string name="export_success">Paylaşıma hazır: %1$s</string>
+    <string name="export_error">Aktarım dosyası oluşturulamadı. Lütfen tekrar deneyin.</string>
+
+    <string name="fair_section_title">Aktif Pazar / Fuar</string>
+    <string name="fair_switch_button">Pazar Değiştir</string>
+    <string name="fair_new_button">Yeni Pazar</string>
+    <string name="fair_edit_costs">Stant Maliyetlerini Düzenle</string>
+    <string name="fair_booth_fee_label">Stant Ücreti (₺)</string>
+    <string name="fair_travel_label">Yol Masrafı (₺)</string>
+    <string name="fair_card_fee_label" formatted="false">Kart Komisyonu (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">KDV Oranı (%)</string>
+    <string name="fair_hours_label">Stant Açık Kalış Saati</string>
+    <string name="fair_name_label">Pazar / Fuar Adı</string>
+    <string name="fair_location_label">Yer veya Şehir</string>
+
+    <string name="sku_catalog_title">Stant Envanteri &amp; Varyantlar</string>
+    <string name="sku_name_label">Ürün Adı</string>
+    <string name="sku_code_label">SKU Kodu</string>
+    <string name="sku_variant_label">Varyant (Beden / Renk)</string>
+    <string name="sku_price_label">Perakende Fiyatı (₺)</string>
+    <string name="sku_cogs_label">Birim Maliyet COGS (₺)</string>
+    <string name="sku_wholesale_label">Toptan Fiyat (₺)</string>
+    <string name="sku_stock_label">Stanttaki Stok</string>
+    <string name="sku_low_threshold_label">Kritik Stok Uyarısı</string>
+    <string name="sku_restock_plus_five">+5 Stok Ekle</string>
+    <string name="sku_delete_confirm_title">SKU Kartı Kaldırılsın mı?</string>
+    <string name="sku_delete_confirm_body">%1$s öğesini kaldırmak, geçmiş defter toplamlarını korurken satış panelinden gizler.</string>
+
+    <string name="ai_advisor_title">Gemini Stok &amp; Fiyat Danışmanı</string>
+    <string name="ai_advisor_subtitle">Stok hızını ve stant fotoğrafını analiz ederek yenileme öncelikleri ve fiyat ipuçları sunar.</string>
+    <string name="ai_pick_photo">Stant Fotoğrafı Seç</string>
+    <string name="ai_photo_attached">Stant fotoğrafı eklendi</string>
+    <string name="ai_run_analysis">Pazar Performansını Analiz Et</string>
+    <string name="ai_running">Satış hızı analiz ediliyor…</string>
+    <string name="ai_pro_badge">PRO</string>
+    <string name="ai_offline_mode_note">Hücresel bağlantı olmadan çevrimdışı analitik hazır.</string>
+
+    <string name="pro_banner_title">BoothTally Pro\'yu Etkinleştir</string>
+    <string name="pro_banner_subtitle">Gemini fotoğraf ve stok danışmanı, çoklu cihaz senkronizasyonu, Sezon PDF raporu ve sınırsız pazar.</string>
+    <string name="pro_status_active">Pro Aktif</string>
+    <string name="pro_status_free">Ücretsiz Çevrimdışı Sürüm</string>
+    <string name="pro_upgrade_cta">Pro\'ya Yükselt</string>
+    <string name="pro_restore_purchases">Satın Alımları Geri Yükle</string>
+    <string name="pro_plan_monthly">Aylık Plan</string>
+    <string name="pro_plan_yearly">Yıllık Plan — En İyi Değer</string>
+    <string name="pro_plan_lifetime">Ömür Boyu Sınırsız</string>
+    <string name="pro_price_monthly_default">79,99 ₺ / ay</string>
+    <string name="pro_price_yearly_default">499,99 ₺ / yıl</string>
+    <string name="pro_price_lifetime_default">999,99 ₺ tek seferlik</string>
+    <string name="pro_pending_notice">Google Play\'de satın alım onayı bekleniyor.</string>
+    <string name="pro_feature_ai">Gemini 2.5 Flash stant fotoğrafı &amp; stok danışmanı</string>
+    <string name="pro_feature_sync">Çoklu stant yardımcısı cihaz bulut senkronizasyonu</string>
+    <string name="pro_feature_pdf">Muhasebeciye hazır Sezon Gelir-Gider &amp; KDV PDF raporu</string>
+    <string name="pro_feature_variants">Sınırsız sezon pazarları ve toptan marjları</string>
+
+    <string name="settings_appearance_title">Görünüm &amp; Erişilebilirlik</string>
+    <string name="settings_dynamic_color">Material You Dinamik Renk Kullan</string>
+    <string name="settings_dynamic_color_desc">Android 12+ üzerinde varsayılan toprak tonu paletini geçersiz kılar.</string>
+    <string name="settings_sync_title">İsteğe Bağlı Bulut Yedekleme &amp; Senkronizasyon</string>
+    <string name="settings_sync_desc" formatted="false">Hesapsız %100 çevrimdışı çalışır. Pro envanterini senkronize etmek için Google ile giriş yapın.</string>
+    <string name="settings_sign_in_google">Google ile Giriş Yap</string>
+    <string name="settings_sign_out">Çıkış Yap</string>
+    <string name="settings_sync_now">Şimdi Senkronize Et</string>
+    <string name="settings_signed_in_as">%1$s olarak giriş yapıldı</string>
+    <string name="settings_sync_offline_fallback">Bulut senkronizasyonu çevrimdışı veya önizleme sürümünde kullanılamaz.</string>
+    <string name="settings_backup_title">Yerel Yedekleme &amp; Geri Yükleme</string>
+    <string name="settings_export_json">JSON Yedeklemesini Dışa Aktar</string>
+    <string name="settings_import_json">JSON Yedeklemesini İçe Aktar</string>
+    <string name="settings_privacy_policy">Gizlilik Politikası</string>
+    <string name="settings_debug_pro_title">Hata Ayıklama / Pro Önizleme Testi</string>
+    <string name="settings_debug_pro_desc">Google Play satın alımından önce QA doğrulaması için Pro özelliklerini yerel olarak test edin.</string>
+
+    <string name="action_save">Kaydet</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_close">Kapat</string>
+    <string name="action_retry">Tekrar Dene</string>
+    <string name="error_invalid_amount">Geçerli bir pozitif sayı girin.</string>
+    <string name="error_required_field">Bu alan zorunludur.</string>
+    <string name="season_summary_title">Çoklu Fuar Sezon Özeti (Pro)</string>
+</resources>

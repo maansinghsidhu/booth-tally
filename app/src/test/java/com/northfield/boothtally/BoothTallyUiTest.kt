@@ -1,0 +1,56 @@
+package com.northfield.boothtally
+
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertTextContains
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performClick
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+
+@RunWith(RobolectricTestRunner::class)
+class BoothTallyUiTest {
+
+    @get:Rule
+    val composeRule = createAndroidComposeRule<MainActivity>()
+
+    @Test
+    fun tapSkuUpdatesGrossAndUndoRestoresThenBreakevenAndProPreviewWork() {
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("sku_tile_sku-stoneware-mug")
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+
+        composeRule.onNodeWithTag("text_ribbon_gross").assertTextContains("$0.00")
+        composeRule.onNodeWithTag("sku_tile_sku-stoneware-mug").performClick()
+
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("btn_undo_last_sale")
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.onNodeWithTag("text_ribbon_gross").assertTextContains("$34.00")
+        composeRule.onNodeWithTag("sku_stock_sku-stoneware-mug").assertTextContains("17 left")
+
+        composeRule.onNodeWithTag("btn_undo_last_sale").performClick()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("btn_undo_last_sale")
+                .fetchSemanticsNodes().isEmpty()
+        }
+        composeRule.onNodeWithTag("text_ribbon_gross").assertTextContains("$0.00")
+
+        composeRule.onNodeWithTag("nav_breakeven").performClick()
+        composeRule.onNodeWithTag("text_breakeven_zone").assertIsDisplayed()
+        composeRule.onNodeWithTag("text_net_booth_profit").assertIsDisplayed()
+
+        composeRule.onNodeWithTag("nav_settings").performClick()
+        composeRule.onNodeWithTag("switch_debug_pro_preview").performClick()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("text_pro_tier_status")
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.onNodeWithTag("text_pro_tier_status").assertTextContains("Pro Active")
+    }
+}

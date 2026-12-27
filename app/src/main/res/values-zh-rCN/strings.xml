@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">BoothTally 实时计数器</string>
+    <string name="widget_description">在主屏幕上实时展示总销售额与摊位盈亏平衡进度。</string>
+    <string name="widget_tap_to_open">点击记录摊位销售</string>
+    <string name="widget_gross_label">总销售额</string>
+    <string name="widget_to_breakeven">距盈亏平衡</string>
+    <string name="widget_net_profit">净利润</string>
+
+    <string name="shortcut_tap_pad_short">点数面板</string>
+    <string name="shortcut_tap_pad_long">打开摊位点数面板</string>
+    <string name="shortcut_breakeven_short">盈亏平衡</string>
+    <string name="shortcut_breakeven_long">查看盈亏平衡仪表盘</string>
+    <string name="shortcut_export_short">导出 CSV</string>
+    <string name="shortcut_export_long">导出集市台账</string>
+
+    <string name="nav_tap_pad">点数面板</string>
+    <string name="nav_breakeven">盈亏平衡</string>
+    <string name="nav_stock_fair">库存与市集</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="ribbon_gross_sales">总销售额</string>
+    <string name="ribbon_to_breakeven">距盈亏平衡</string>
+    <string name="ribbon_net_profit">净利润</string>
+    <string name="ribbon_fee_covered">摊位费已回本</string>
+    <string name="ribbon_cogs_covered">成本已回本</string>
+    <string name="ribbon_profit_zone">盈利区间</string>
+
+    <string name="tender_cash">现金</string>
+    <string name="tender_card">刷卡</string>
+    <string name="tender_venmo">Venmo / 二维码</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">100% 离线可用</string>
+    <string name="tap_pad_undo_last">撤销上一步</string>
+    <string name="tap_pad_recent_sale">最近点击: %1$s</string>
+    <string name="tap_pad_stock_left">剩余 %1$d 件</string>
+    <string name="tap_pad_sold_out">已售罄</string>
+    <string name="tap_pad_low_stock">库存紧张</string>
+    <string name="tap_pad_sold_count">已售 %1$d 件</string>
+    <string name="tap_pad_add_sku">添加 SKU 瓷贴</string>
+    <string name="tap_pad_empty_title">当前摊位看板没有 SKU 瓷贴</string>
+    <string name="tap_pad_empty_body">输入您的手作商品零售价与成本，即可开始单手点数记录销售。</string>
+    <string name="tap_pad_quick_sale">自定义销售</string>
+    <string name="tap_pad_search_hint">筛选摊位 SKU</string>
+
+    <string name="gauge_title">摊位费盈亏平衡温度计</string>
+    <string name="gauge_zone_fee">区间 1: 回本摊位费与差旅</string>
+    <string name="gauge_zone_cogs">区间 2: 回本商品成本与手续费</string>
+    <string name="gauge_zone_profit">区间 3: 摊位净利润</string>
+    <string name="gauge_milestone_fee">摊位费</string>
+    <string name="gauge_milestone_cogs">成本</string>
+    <string name="gauge_milestone_profit">利润</string>
+
+    <string name="pnl_breakdown_title">市集日盈亏台账</string>
+    <string name="pnl_gross_sales">总销售额 (%1$d 次点击)</string>
+    <string name="pnl_item_cogs">商品成本 (COGS)</string>
+    <string name="pnl_booth_fee">摊位租赁费</string>
+    <string name="pnl_travel_expense">差旅与住宿费</string>
+    <string name="pnl_card_fees">刷卡处理费</string>
+    <string name="pnl_net_profit">摊位净利润</string>
+    <string name="pnl_est_sales_tax">预估营业税 (%1$s)</string>
+
+    <string name="tender_split_title">支付方式占比</string>
+    <string name="velocity_title">SKU 销售流转速度</string>
+    <string name="velocity_rate">%1$s / 小时</string>
+    <string name="velocity_sell_through" formatted="false">已售出 %1$d%%</string>
+    <string name="velocity_empty">点击记录第一笔销售以查看每小时售出速度。</string>
+
+    <string name="export_section_title">收摊日结结算导出</string>
+    <string name="export_csv_button">导出 CSV 台账</string>
+    <string name="export_text_button">分享纯文本摘要</string>
+    <string name="export_pdf_button">赛季盈亏 PDF (Pro)</string>
+    <string name="export_success">导出文件已就绪: %1$s</string>
+    <string name="export_error">创建导出文件失败，请重试。</string>
+
+    <string name="fair_section_title">当前市集活动</string>
+    <string name="fair_switch_button">切换市集</string>
+    <string name="fair_new_button">新建市集</string>
+    <string name="fair_edit_costs">编辑摊位成本</string>
+    <string name="fair_booth_fee_label">摊位费 ($)</string>
+    <string name="fair_travel_label">差旅费 ($)</string>
+    <string name="fair_card_fee_label" formatted="false">刷卡手续费 (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">营业税 (%)</string>
+    <string name="fair_hours_label">摊位营业时间</string>
+    <string name="fair_name_label">市集活动名称</string>
+    <string name="fair_location_label">地点或城市</string>
+
+    <string name="sku_catalog_title">摊位库存与规格</string>
+    <string name="sku_name_label">商品名称</string>
+    <string name="sku_code_label">SKU 编码</string>
+    <string name="sku_variant_label">规格 (尺寸 / 颜色)</string>
+    <string name="sku_price_label">零售价 ($)</string>
+    <string name="sku_cogs_label">单位成本 COGS ($)</string>
+    <string name="sku_wholesale_label">批发价 ($)</string>
+    <string name="sku_stock_label">台面现有库存</string>
+    <string name="sku_low_threshold_label">低库存预警阈值</string>
+    <string name="sku_restock_plus_five">库存 +5</string>
+    <string name="sku_delete_confirm_title">删除 SKU 瓷贴？</string>
+    <string name="sku_delete_confirm_body">删除 %1$s 将其从点数面板隐藏，同时保留以往的台账总额。</string>
+
+    <string name="ai_advisor_title">Gemini 补货与定价顾问</string>
+    <string name="ai_advisor_subtitle">分析销售流转速度与摊位实景照片，提供补货优先级和打包优惠建议。</string>
+    <string name="ai_pick_photo">选择摊位照片</string>
+    <string name="ai_photo_attached">已附加摊位照片</string>
+    <string name="ai_run_analysis">分析市集业绩</string>
+    <string name="ai_running">正在分析摊位销售速度…</string>
+    <string name="ai_pro_badge">PRO</string>
+    <string name="ai_offline_mode_note">无信号时自动启用离线确定性建议。</string>
+
+    <string name="pro_banner_title">解锁 BoothTally Pro 版</string>
+    <string name="pro_banner_subtitle">Gemini 照片与补货顾问、多设备摊位同步、赛季盈亏 PDF 及无限市集。</string>
+    <string name="pro_status_active">Pro 已激活</string>
+    <string name="pro_status_free">免费离线版</string>
+    <string name="pro_upgrade_cta">升级到 Pro 版</string>
+    <string name="pro_restore_purchases">恢复购买</string>
+    <string name="pro_plan_monthly">月度订阅</string>
+    <string name="pro_plan_yearly">年度订阅 — 超值推荐</string>
+    <string name="pro_plan_lifetime">永久买断</string>
+    <string name="pro_price_monthly_default">$3.99 / 月</string>
+    <string name="pro_price_yearly_default">$24.99 / 年</string>
+    <string name="pro_price_lifetime_default">$49.99 永久买断</string>
+    <string name="pro_pending_notice">等待 Google Play 确认购买。</string>
+    <string name="pro_feature_ai">Gemini 2.5 Flash 摊位照片与补货顾问</string>
+    <string name="pro_feature_sync">多设备摊位助手 Google 云端同步</string>
+    <string name="pro_feature_pdf">会计师级赛季盈亏与营业税 PDF 报表</string>
+    <string name="pro_feature_variants">无限赛季市集与批发毛利管理</string>
+
+    <string name="settings_appearance_title">外观与无障碍</string>
+    <string name="settings_dynamic_color">使用 Material You 动态取色</string>
+    <string name="settings_dynamic_color_desc">在 Android 12+ 上覆盖默认的手作工坊与陶土配色方案。</string>
+    <string name="settings_sync_title">可选的云端备份与摊位同步</string>
+    <string name="settings_sync_desc" formatted="false">100% 离线运行，无需账号。登录 Google 即可在多台助手手机间同步 Pro 库存。</string>
+    <string name="settings_sign_in_google">使用 Google 账号登录</string>
+    <string name="settings_sign_out">退出登录</string>
+    <string name="settings_sync_now">立即同步</string>
+    <string name="settings_signed_in_as">已登录为 %1$s</string>
+    <string name="settings_sync_offline_fallback">离线状态或预览版中无法使用云端同步。</string>
+    <string name="settings_backup_title">本地备份与导入</string>
+    <string name="settings_export_json">导出 JSON 备份</string>
+    <string name="settings_import_json">导入 JSON 备份</string>
+    <string name="settings_privacy_policy">隐私政策</string>
+    <string name="settings_debug_pro_title">调试 / 测试 Pro 预览</string>
+    <string name="settings_debug_pro_desc">在 Google Play 购买前本地预览 Pro 功能以进行 QA 验证。</string>
+
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_close">关闭</string>
+    <string name="action_retry">重试</string>
+    <string name="error_invalid_amount">请输入有效的非负数。</string>
+    <string name="error_required_field">此项为必填项。</string>
+    <string name="season_summary_title">多市集赛季汇总 (Pro)</string>
+</resources>

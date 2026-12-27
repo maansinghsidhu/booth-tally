@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">BoothTally Live Counter</string>
+    <string name="widget_description">Shows live gross sales and booth breakeven progress from your home screen.</string>
+    <string name="widget_tap_to_open">Tap to log booth sales</string>
+    <string name="widget_gross_label">Gross</string>
+    <string name="widget_to_breakeven">To Breakeven</string>
+    <string name="widget_net_profit">Net Profit</string>
+
+    <string name="shortcut_tap_pad_short">Tap Pad</string>
+    <string name="shortcut_tap_pad_long">Open Booth Tap Pad</string>
+    <string name="shortcut_breakeven_short">Breakeven</string>
+    <string name="shortcut_breakeven_long">View Breakeven Gauge</string>
+    <string name="shortcut_export_short">Export CSV</string>
+    <string name="shortcut_export_long">Export Market Ledger</string>
+
+    <string name="nav_tap_pad">Tap Pad</string>
+    <string name="nav_breakeven">Breakeven</string>
+    <string name="nav_stock_fair">Stock &amp; Fair</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="ribbon_gross_sales">Gross Sales</string>
+    <string name="ribbon_to_breakeven">To Breakeven</string>
+    <string name="ribbon_net_profit">Net Profit</string>
+    <string name="ribbon_fee_covered">Fee Covered</string>
+    <string name="ribbon_cogs_covered">COGS Covered</string>
+    <string name="ribbon_profit_zone">Profit Zone</string>
+
+    <string name="tender_cash">Cash</string>
+    <string name="tender_card">Card</string>
+    <string name="tender_venmo">Venmo / QR</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">100% Offline Ready</string>
+    <string name="tap_pad_undo_last">Undo Last</string>
+    <string name="tap_pad_recent_sale">Last tap: %1$s</string>
+    <string name="tap_pad_stock_left">%1$d left</string>
+    <string name="tap_pad_sold_out">Sold Out</string>
+    <string name="tap_pad_low_stock">Low Stock</string>
+    <string name="tap_pad_sold_count">%1$d sold</string>
+    <string name="tap_pad_add_sku">Add SKU Tile</string>
+    <string name="tap_pad_empty_title">No SKU tiles on this booth board</string>
+    <string name="tap_pad_empty_body">Add your handmade items with retail price and cost to start one-thumb booth tapping.</string>
+    <string name="tap_pad_quick_sale">Custom Sale</string>
+    <string name="tap_pad_search_hint">Filter booth SKUs</string>
+
+    <string name="gauge_title">Booth-Fee Breakeven Thermometer</string>
+    <string name="gauge_zone_fee">Zone 1: Covering Booth &amp; Travel</string>
+    <string name="gauge_zone_cogs">Zone 2: Covering Item Costs &amp; Fees</string>
+    <string name="gauge_zone_profit">Zone 3: Net Booth Profit</string>
+    <string name="gauge_milestone_fee">Fee</string>
+    <string name="gauge_milestone_cogs">COGS</string>
+    <string name="gauge_milestone_profit">Profit</string>
+
+    <string name="pnl_breakdown_title">Market-Day P&amp;L Ledger</string>
+    <string name="pnl_gross_sales">Gross Sales (%1$d taps)</string>
+    <string name="pnl_item_cogs">Item Cost (COGS)</string>
+    <string name="pnl_booth_fee">Booth Space Fee</string>
+    <string name="pnl_travel_expense">Travel &amp; Lodging</string>
+    <string name="pnl_card_fees">Card Processing Fees</string>
+    <string name="pnl_net_profit">Net Booth Profit</string>
+    <string name="pnl_est_sales_tax">Est. Sales Tax (%1$s)</string>
+
+    <string name="tender_split_title">Tender Breakdown</string>
+    <string name="velocity_title">SKU Sell-Through Velocity</string>
+    <string name="velocity_rate">%1$s / hr</string>
+    <string name="velocity_sell_through">%1$d%% sold</string>
+    <string name="velocity_empty">Tap your first sale to see live units-per-hour velocity.</string>
+
+    <string name="export_section_title">End-of-Day Settlement Export</string>
+    <string name="export_csv_button">Export CSV Ledger</string>
+    <string name="export_text_button">Share Plain-Text Summary</string>
+    <string name="export_pdf_button">Season P&amp;L PDF (Pro)</string>
+    <string name="export_success">Export ready to share: %1$s</string>
+    <string name="export_error">Could not create export file. Please try again.</string>
+
+    <string name="fair_section_title">Active Market Fair</string>
+    <string name="fair_switch_button">Switch Fair</string>
+    <string name="fair_new_button">New Fair</string>
+    <string name="fair_edit_costs">Edit Booth Costs</string>
+    <string name="fair_booth_fee_label">Booth Fee ($)</string>
+    <string name="fair_travel_label">Travel Expense ($)</string>
+    <string name="fair_card_fee_label" formatted="false">Card Fee (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">Sales Tax (%)</string>
+    <string name="fair_hours_label">Booth Hours Open</string>
+    <string name="fair_name_label">Market Fair Name</string>
+    <string name="fair_location_label">Venue or City</string>
+
+    <string name="sku_catalog_title">Booth Inventory &amp; Variants</string>
+    <string name="sku_name_label">Item Name</string>
+    <string name="sku_code_label">SKU Code</string>
+    <string name="sku_variant_label">Variant (Size / Colorway)</string>
+    <string name="sku_price_label">Retail Price ($)</string>
+    <string name="sku_cogs_label">Unit Cost COGS ($)</string>
+    <string name="sku_wholesale_label">Wholesale Price ($)</string>
+    <string name="sku_stock_label">Stock On Table</string>
+    <string name="sku_low_threshold_label">Low-Stock Alert At</string>
+    <string name="sku_restock_plus_five">+5 Stock</string>
+    <string name="sku_delete_confirm_title">Remove SKU Tile?</string>
+    <string name="sku_delete_confirm_body">Removing %1$s hides it from the tap board while keeping past ledger totals intact.</string>
+
+    <string name="ai_advisor_title">Gemini Restock &amp; Pricing Advisor</string>
+    <string name="ai_advisor_subtitle">Analyzes SKU velocity and booth layout photo for restock priorities and bundle price nudges.</string>
+    <string name="ai_pick_photo">Pick Booth Photo</string>
+    <string name="ai_photo_attached">Booth photo attached</string>
+    <string name="ai_run_analysis">Analyze Market Performance</string>
+    <string name="ai_running">Analyzing booth velocity…</string>
+    <string name="ai_pro_badge">PRO</string>
+    <string name="ai_offline_mode_note">Offline deterministic advisory ready without cell signal.</string>
+
+    <string name="pro_banner_title">Unlock BoothTally Pro</string>
+    <string name="pro_banner_subtitle">Gemini photo &amp; restock advisor, multi-device stall sync, Season P&amp;L PDF &amp; unlimited fairs.</string>
+    <string name="pro_status_active">Pro Active</string>
+    <string name="pro_status_free">Free Offline Tier</string>
+    <string name="pro_upgrade_cta">Upgrade to Pro</string>
+    <string name="pro_restore_purchases">Restore Purchases</string>
+    <string name="pro_plan_monthly">Monthly Plan</string>
+    <string name="pro_plan_yearly">Annual Plan — Best Value</string>
+    <string name="pro_plan_lifetime">Lifetime Unlock</string>
+    <string name="pro_price_monthly_default">$3.99 / month</string>
+    <string name="pro_price_yearly_default">$24.99 / year</string>
+    <string name="pro_price_lifetime_default">$49.99 one-time</string>
+    <string name="pro_pending_notice">Purchase pending confirmation in Google Play.</string>
+    <string name="pro_feature_ai">Gemini 2.5 Flash booth photo &amp; restock advisor</string>
+    <string name="pro_feature_sync">Multi-device stall-helper Google cloud sync</string>
+    <string name="pro_feature_pdf">Accountant-ready Season P&amp;L &amp; Sales Tax PDF</string>
+    <string name="pro_feature_variants">Unlimited season fairs &amp; wholesale margins</string>
+
+    <string name="settings_appearance_title">Appearance &amp; Accessibility</string>
+    <string name="settings_dynamic_color">Use Material You Dynamic Color</string>
+    <string name="settings_dynamic_color_desc">Overrides default Artisan Kraft &amp; Terracotta palette on Android 12+.</string>
+    <string name="settings_sync_title">Optional Cloud Backup &amp; Stall Sync</string>
+    <string name="settings_sync_desc" formatted="false">Works 100% offline without an account. Sign in with Google to sync Pro inventory across helper phones.</string>
+    <string name="settings_sign_in_google">Sign In with Google</string>
+    <string name="settings_sign_out">Sign Out</string>
+    <string name="settings_sync_now">Sync Now</string>
+    <string name="settings_signed_in_as">Signed in as %1$s</string>
+    <string name="settings_sync_offline_fallback">Cloud sync unavailable offline or in preview build.</string>
+    <string name="settings_backup_title">Local Backup &amp; Import</string>
+    <string name="settings_export_json">Export JSON Backup</string>
+    <string name="settings_import_json">Import JSON Backup</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_debug_pro_title">Debug / Test Pro Preview</string>
+    <string name="settings_debug_pro_desc">Preview Pro features locally for QA verification before Play Billing purchase.</string>
+
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Retry</string>
+    <string name="error_invalid_amount">Enter a valid non-negative number.</string>
+    <string name="error_required_field">This field is required.</string>
+    <string name="season_summary_title">Multi-Fair Season Summary (Pro)</string>
+</resources>

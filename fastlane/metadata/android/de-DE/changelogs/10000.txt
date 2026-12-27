@@ -1,0 +1,1 @@
+Erste Version 1.0.0: Offline Ein-Daumen-SKU-Tipp-Pad, Live Compose-Canvas-Break-even-Thermometer, Bar/Karte/QR-Aufteilung, CSV-Export, Jetpack-Glance-Widget und BoothTally Pro mit Gemini 2.5 Flash Berater, Saison-PDF und optionalem Cloud-Sync.

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">Contador en vivo BoothTally</string>
+    <string name="widget_description">Muestra las ventas brutas en vivo y el progreso del punto de equilibrio desde tu pantalla de inicio.</string>
+    <string name="widget_tap_to_open">Toca para registrar ventas</string>
+    <string name="widget_gross_label">Bruto</string>
+    <string name="widget_to_breakeven">Para equilibrio</string>
+    <string name="widget_net_profit">Beneficio neto</string>
+
+    <string name="shortcut_tap_pad_short">Panel de ventas</string>
+    <string name="shortcut_tap_pad_long">Abrir panel táctil de stand</string>
+    <string name="shortcut_breakeven_short">Equilibrio</string>
+    <string name="shortcut_breakeven_long">Ver medidor de equilibrio</string>
+    <string name="shortcut_export_short">Exportar CSV</string>
+    <string name="shortcut_export_long">Exportar libro de mercado</string>
+
+    <string name="nav_tap_pad">Panel táctil</string>
+    <string name="nav_breakeven">Equilibrio</string>
+    <string name="nav_stock_fair">Inventario y feria</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <string name="ribbon_gross_sales">Ventas brutas</string>
+    <string name="ribbon_to_breakeven">Para equilibrio</string>
+    <string name="ribbon_net_profit">Beneficio neto</string>
+    <string name="ribbon_fee_covered">Comisión cubierta</string>
+    <string name="ribbon_cogs_covered">COGS cubierto</string>
+    <string name="ribbon_profit_zone">Zona de beneficios</string>
+
+    <string name="tender_cash">Efectivo</string>
+    <string name="tender_card">Tarjeta</string>
+    <string name="tender_venmo">Venmo / QR</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">100% listo sin conexión</string>
+    <string name="tap_pad_undo_last">Deshacer último</string>
+    <string name="tap_pad_recent_sale">Último toque: %1$s</string>
+    <string name="tap_pad_stock_left">Quedan %1$d</string>
+    <string name="tap_pad_sold_out">Agotado</string>
+    <string name="tap_pad_low_stock">Stock bajo</string>
+    <string name="tap_pad_sold_count">%1$d vendidos</string>
+    <string name="tap_pad_add_sku">Añadir ficha de SKU</string>
+    <string name="tap_pad_empty_title">No hay fichas de SKU en este tablero</string>
+    <string name="tap_pad_empty_body">Añade tus artículos artesanales con precio de venta y coste para empezar a registrar ventas.</string>
+    <string name="tap_pad_quick_sale">Venta rápida</string>
+    <string name="tap_pad_search_hint">Filtrar SKUs del stand</string>
+
+    <string name="gauge_title">Termómetro de equilibrio de stand</string>
+    <string name="gauge_zone_fee">Zona 1: Cubriendo stand y viaje</string>
+    <string name="gauge_zone_cogs">Zona 2: Cubriendo costes y comisiones</string>
+    <string name="gauge_zone_profit">Zona 3: Beneficio neto del stand</string>
+    <string name="gauge_milestone_fee">Comisión</string>
+    <string name="gauge_milestone_cogs">COGS</string>
+    <string name="gauge_milestone_profit">Beneficio</string>
+
+    <string name="pnl_breakdown_title">Libro de P&amp;L del día de mercado</string>
+    <string name="pnl_gross_sales">Ventas brutas (%1$d toques)</string>
+    <string name="pnl_item_cogs">Coste de artículos (COGS)</string>
+    <string name="pnl_booth_fee">Tarifa de espacio de stand</string>
+    <string name="pnl_travel_expense">Gastos de viaje y alojamiento</string>
+    <string name="pnl_card_fees">Comisiones de tarjetas</string>
+    <string name="pnl_net_profit">Beneficio neto del stand</string>
+    <string name="pnl_est_sales_tax">Impuesto estimado (%1$s)</string>
+
+    <string name="tender_split_title">Desglose por método de pago</string>
+    <string name="velocity_title">Velocidad de venta de SKUs</string>
+    <string name="velocity_rate">%1$s / h</string>
+    <string name="velocity_sell_through" formatted="false">%1$d%% vendido</string>
+    <string name="velocity_empty">Registra tu primera venta para ver la velocidad por hora en vivo.</string>
+
+    <string name="export_section_title">Exportación de cierre de jornada</string>
+    <string name="export_csv_button">Exportar libro CSV</string>
+    <string name="export_text_button">Compartir resumen de texto</string>
+    <string name="export_pdf_button">PDF de P&amp;L de temporada (Pro)</string>
+    <string name="export_success">Exportación lista para compartir: %1$s</string>
+    <string name="export_error">No se pudo crear el archivo de exportación. Inténtalo de nuevo.</string>
+
+    <string name="fair_section_title">Feria de mercado activa</string>
+    <string name="fair_switch_button">Cambiar feria</string>
+    <string name="fair_new_button">Nueva feria</string>
+    <string name="fair_edit_costs">Editar costes del stand</string>
+    <string name="fair_booth_fee_label">Tarifa de stand ($)</string>
+    <string name="fair_travel_label">Gastos de viaje ($)</string>
+    <string name="fair_card_fee_label" formatted="false">Comisión de tarjeta (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">Impuesto de ventas (%)</string>
+    <string name="fair_hours_label">Horas de apertura del stand</string>
+    <string name="fair_name_label">Nombre de la feria</string>
+    <string name="fair_location_label">Lugar o ciudad</string>
+
+    <string name="sku_catalog_title">Inventario y variantes del stand</string>
+    <string name="sku_name_label">Nombre del artículo</string>
+    <string name="sku_code_label">Código SKU</string>
+    <string name="sku_variant_label">Variante (Talla / Color)</string>
+    <string name="sku_price_label">Precio de venta ($)</string>
+    <string name="sku_cogs_label">Coste unitario COGS ($)</string>
+    <string name="sku_wholesale_label">Precio al por mayor ($)</string>
+    <string name="sku_stock_label">Stock en mesa</string>
+    <string name="sku_low_threshold_label">Alerta de stock bajo en</string>
+    <string name="sku_restock_plus_five">+5 Stock</string>
+    <string name="sku_delete_confirm_title">¿Eliminar ficha de SKU?</string>
+    <string name="sku_delete_confirm_body">Eliminar %1$s lo oculta del panel táctil manteniendo intactos los totales anteriores del libro.</string>
+
+    <string name="ai_advisor_title">Asesor de reabastecimiento y precios Gemini</string>
+    <string name="ai_advisor_subtitle">Analiza la velocidad de los SKU y la foto del stand para prioridades de reabastecimiento y precios.</string>
+    <string name="ai_pick_photo">Elegir foto del stand</string>
+    <string name="ai_photo_attached">Foto del stand adjunta</string>
+    <string name="ai_run_analysis">Analizar rendimiento en el mercado</string>
+    <string name="ai_running">Analizando velocidad del stand…</string>
+    <string name="ai_pro_badge">PRO</string>
+    <string name="ai_offline_mode_note">Asesoramiento determinista offline listo sin cobertura móvil.</string>
+
+    <string name="pro_banner_title">Desbloquear BoothTally Pro</string>
+    <string name="pro_banner_subtitle">Asesor Gemini, sincronización de puestos, PDF de P&amp;L de temporada y ferias ilimitadas.</string>
+    <string name="pro_status_active">Pro activo</string>
+    <string name="pro_status_free">Nivel gratuito sin conexión</string>
+    <string name="pro_upgrade_cta">Actualizar a Pro</string>
+    <string name="pro_restore_purchases">Restaurar compras</string>
+    <string name="pro_plan_monthly">Plan mensual</string>
+    <string name="pro_plan_yearly">Plan anual — Mejor valor</string>
+    <string name="pro_plan_lifetime">Desbloqueo de por vida</string>
+    <string name="pro_price_monthly_default">$3.99 / mes</string>
+    <string name="pro_price_yearly_default">$24.99 / año</string>
+    <string name="pro_price_lifetime_default">$49.99 pago único</string>
+    <string name="pro_pending_notice">Compra pendiente de confirmación en Google Play.</string>
+    <string name="pro_feature_ai">Asesor de fotos y reabastecimiento Gemini 2.5 Flash</string>
+    <string name="pro_feature_sync">Sincronización en la nube para ayudantes en varios dispositivos</string>
+    <string name="pro_feature_pdf">PDF de P&amp;L de temporada y de impuestos listo para contabilidad</string>
+    <string name="pro_feature_variants">Ferias de temporada ilimitadas y márgenes mayoristas</string>
+
+    <string name="settings_appearance_title">Apariencia y accesibilidad</string>
+    <string name="settings_dynamic_color">Usar color dinámico Material You</string>
+    <string name="settings_dynamic_color_desc">Sustituye la paleta predeterminada en Android 12+.</string>
+    <string name="settings_sync_title">Copia de seguridad en la nube y sincronización</string>
+    <string name="settings_sync_desc" formatted="false">Funciona 100% offline. Inicia sesión con Google para sincronizar inventario Pro.</string>
+    <string name="settings_sign_in_google">Iniciar sesión con Google</string>
+    <string name="settings_sign_out">Cerrar sesión</string>
+    <string name="settings_sync_now">Sincronizar ahora</string>
+    <string name="settings_signed_in_as">Sesión iniciada como %1$s</string>
+    <string name="settings_sync_offline_fallback">Sincronización en la nube no disponible sin conexión o en compilación de prueba.</string>
+    <string name="settings_backup_title">Copia de seguridad local e importación</string>
+    <string name="settings_export_json">Exportar copia JSON</string>
+    <string name="settings_import_json">Importar copia JSON</string>
+    <string name="settings_privacy_policy">Política de privacidad</string>
+    <string name="settings_debug_pro_title">Depurar / Probar vista previa Pro</string>
+    <string name="settings_debug_pro_desc">Vista previa de funciones Pro localmente antes de la compra en Google Play.</string>
+
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="error_invalid_amount">Introduce un número válido no negativo.</string>
+    <string name="error_required_field">Este campo es obligatorio.</string>
+    <string name="season_summary_title">Resumen de temporada multiferia (Pro)</string>
+</resources>

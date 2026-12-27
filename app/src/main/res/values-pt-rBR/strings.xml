@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">Contador ao vivo BoothTally</string>
+    <string name="widget_description">Mostra as vendas brutas em tempo real e o progresso do ponto de equilíbrio na tela inicial.</string>
+    <string name="widget_tap_to_open">Toque para registrar vendas</string>
+    <string name="widget_gross_label">Bruto</string>
+    <string name="widget_to_breakeven">Para o equilíbrio</string>
+    <string name="widget_net_profit">Lucro líquido</string>
+
+    <string name="shortcut_tap_pad_short">Painel de toques</string>
+    <string name="shortcut_tap_pad_long">Abrir painel de vendas da barraca</string>
+    <string name="shortcut_breakeven_short">Equilíbrio</string>
+    <string name="shortcut_breakeven_long">Ver medidor de equilíbrio</string>
+    <string name="shortcut_export_short">Exportar CSV</string>
+    <string name="shortcut_export_long">Exportar livro do mercado</string>
+
+    <string name="nav_tap_pad">Painel de toques</string>
+    <string name="nav_breakeven">Equilíbrio</string>
+    <string name="nav_stock_fair">Estoque e feira</string>
+    <string name="nav_settings">Configurações</string>
+
+    <string name="ribbon_gross_sales">Vendas brutas</string>
+    <string name="ribbon_to_breakeven">Para o equilíbrio</string>
+    <string name="ribbon_net_profit">Lucro líquido</string>
+    <string name="ribbon_fee_covered">Taxa coberta</string>
+    <string name="ribbon_cogs_covered">COGS coberto</string>
+    <string name="ribbon_profit_zone">Zona de lucro</string>
+
+    <string name="tender_cash">Dinheiro</string>
+    <string name="tender_card">Cartão</string>
+    <string name="tender_venmo">Venmo / Pix</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">100% pronto offline</string>
+    <string name="tap_pad_undo_last">Desfazer último</string>
+    <string name="tap_pad_recent_sale">Último toque: %1$s</string>
+    <string name="tap_pad_stock_left">Restam %1$d</string>
+    <string name="tap_pad_sold_out">Esgotado</string>
+    <string name="tap_pad_low_stock">Estoque baixo</string>
+    <string name="tap_pad_sold_count">%1$d vendidos</string>
+    <string name="tap_pad_add_sku">Adicionar bloco de SKU</string>
+    <string name="tap_pad_empty_title">Sem blocos de SKU nesta barraca</string>
+    <string name="tap_pad_empty_body">Adicione seus itens artesanais com preço de venda e custo para começar a registrar vendas.</string>
+    <string name="tap_pad_quick_sale">Venda rápida</string>
+    <string name="tap_pad_search_hint">Filtrar SKUs da barraca</string>
+
+    <string name="gauge_title">Termômetro de equilíbrio da barraca</string>
+    <string name="gauge_zone_fee">Zona 1: Cobrindo barraca e viagem</string>
+    <string name="gauge_zone_cogs">Zona 2: Cobrindo custos e taxas</string>
+    <string name="gauge_zone_profit">Zona 3: Lucro líquido da barraca</string>
+    <string name="gauge_milestone_fee">Taxa</string>
+    <string name="gauge_milestone_cogs">COGS</string>
+    <string name="gauge_milestone_profit">Lucro</string>
+
+    <string name="pnl_breakdown_title">Livro de DRE do dia de mercado</string>
+    <string name="pnl_gross_sales">Vendas brutas (%1$d toques)</string>
+    <string name="pnl_item_cogs">Custo dos itens (COGS)</string>
+    <string name="pnl_booth_fee">Taxa do espaço da barraca</string>
+    <string name="pnl_travel_expense">Despesas de viagem e hospedagem</string>
+    <string name="pnl_card_fees">Taxas de processamento de cartão</string>
+    <string name="pnl_net_profit">Lucro líquido da barraca</string>
+    <string name="pnl_est_sales_tax">Imposto est. sobre vendas (%1$s)</string>
+
+    <string name="tender_split_title">Detalhamento por pagamento</string>
+    <string name="velocity_title">Velocidade de saída de SKUs</string>
+    <string name="velocity_rate">%1$s / h</string>
+    <string name="velocity_sell_through" formatted="false">%1$d%% vendido</string>
+    <string name="velocity_empty">Registre sua primeira venda para ver a velocidade horária em tempo real.</string>
+
+    <string name="export_section_title">Exportação de fechamento de dia</string>
+    <string name="export_csv_button">Exportar planilha CSV</string>
+    <string name="export_text_button">Compartilhar resumo em texto</string>
+    <string name="export_pdf_button">PDF de DRE da temporada (Pro)</string>
+    <string name="export_success">Exportação pronta para compartilhar: %1$s</string>
+    <string name="export_error">Não foi possível criar o arquivo de exportação. Tente novamente.</string>
+
+    <string name="fair_section_title">Feira de mercado ativa</string>
+    <string name="fair_switch_button">Trocar de feira</string>
+    <string name="fair_new_button">Nova feira</string>
+    <string name="fair_edit_costs">Editar custos da barraca</string>
+    <string name="fair_booth_fee_label">Taxa da barraca ($)</string>
+    <string name="fair_travel_label">Despesas de viagem ($)</string>
+    <string name="fair_card_fee_label" formatted="false">Taxa de cartão (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">Imposto de vendas (%)</string>
+    <string name="fair_hours_label">Horas de abertura da barraca</string>
+    <string name="fair_name_label">Nome da feira de mercado</string>
+    <string name="fair_location_label">Local ou cidade</string>
+
+    <string name="sku_catalog_title">Inventário e variantes da barraca</string>
+    <string name="sku_name_label">Nome do item</string>
+    <string name="sku_code_label">Código SKU</string>
+    <string name="sku_variant_label">Variante (Tamanho / Cor)</string>
+    <string name="sku_price_label">Preço de varejo ($)</string>
+    <string name="sku_cogs_label">Custo unitário COGS ($)</string>
+    <string name="sku_wholesale_label">Preço de atacado ($)</string>
+    <string name="sku_stock_label">Estoque na mesa</string>
+    <string name="sku_low_threshold_label">Alerta de estoque baixo em</string>
+    <string name="sku_restock_plus_five">+5 Estoque</string>
+    <string name="sku_delete_confirm_title">Remover bloco de SKU?</string>
+    <string name="sku_delete_confirm_body">Remover %1$s o oculta do painel de toques mantendo os totais anteriores intactos.</string>
+
+    <string name="ai_advisor_title">Consultor de reposição e preços Gemini</string>
+    <string name="ai_advisor_subtitle">Analisa a velocidade de vendas e foto da barraca para prioridades de reposição.</string>
+    <string name="ai_pick_photo">Escolher foto da barraca</string>
+    <string name="ai_photo_attached">Foto da barraca anexada</string>
+    <string name="ai_run_analysis">Analisar desempenho no mercado</string>
+    <string name="ai_running">Analisando velocidade da barraca…</string>
+    <string name="ai_pro_badge">PRO</string>
+    <string name="ai_offline_mode_note">Assessoria determinística offline pronta sem sinal de celular.</string>
+
+    <string name="pro_banner_title">Desbloquear BoothTally Pro</string>
+    <string name="pro_banner_subtitle">Consultor Gemini, sincronização de barraca, PDF de DRE e feiras ilimitadas.</string>
+    <string name="pro_status_active">Pro ativo</string>
+    <string name="pro_status_free">Plano gratuito offline</string>
+    <string name="pro_upgrade_cta">Atualizar para Pro</string>
+    <string name="pro_restore_purchases">Restaurar compras</string>
+    <string name="pro_plan_monthly">Plano mensal</string>
+    <string name="pro_plan_yearly">Plano anual — Melhor valor</string>
+    <string name="pro_plan_lifetime">Desbloqueio vitalício</string>
+    <string name="pro_price_monthly_default">$3.99 / mês</string>
+    <string name="pro_price_yearly_default">$24.99 / ano</string>
+    <string name="pro_price_lifetime_default">$49.99 pagamento único</string>
+    <string name="pro_pending_notice">Compra pendente de confirmação no Google Play.</string>
+    <string name="pro_feature_ai">Consultor de foto e reposição Gemini 2.5 Flash</string>
+    <string name="pro_feature_sync">Sincronização em nuvem para ajudantes em vários dispositivos</string>
+    <string name="pro_feature_pdf">PDF de DRE da temporada e impostos pronto para contabilidade</string>
+    <string name="pro_feature_variants">Feiras de temporada ilimitadas e margens de atacado</string>
+
+    <string name="settings_appearance_title">Aparência e acessibilidade</string>
+    <string name="settings_dynamic_color">Usar cor dinâmica Material You</string>
+    <string name="settings_dynamic_color_desc">Substitui a paleta padrão no Android 12+.</string>
+    <string name="settings_sync_title">Backup em nuvem e sincronização</string>
+    <string name="settings_sync_desc" formatted="false">Funciona 100% offline. Faça login com o Google para sincronizar o inventário Pro.</string>
+    <string name="settings_sign_in_google">Entrar com o Google</string>
+    <string name="settings_sign_out">Sair</string>
+    <string name="settings_sync_now">Sincronizar agora</string>
+    <string name="settings_signed_in_as">Conectado como %1$s</string>
+    <string name="settings_sync_offline_fallback">Sincronização indisponível offline ou em versão de teste.</string>
+    <string name="settings_backup_title">Backup local e importação</string>
+    <string name="settings_export_json">Exportar backup JSON</string>
+    <string name="settings_import_json">Importar backup JSON</string>
+    <string name="settings_privacy_policy">Política de privacidade</string>
+    <string name="settings_debug_pro_title">Depurar / Testar visualização Pro</string>
+    <string name="settings_debug_pro_desc">Visualize recursos Pro localmente antes da compra na Google Play.</string>
+
+    <string name="action_save">Salvar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_close">Fechar</string>
+    <string name="action_retry">Tentar novamente</string>
+    <string name="error_invalid_amount">Insira um número válido não negativo.</string>
+    <string name="error_required_field">Este campo é obrigatório.</string>
+    <string name="season_summary_title">Resumo de temporada multifeira (Pro)</string>
+</resources>

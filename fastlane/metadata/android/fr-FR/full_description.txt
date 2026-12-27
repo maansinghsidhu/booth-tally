@@ -1,0 +1,20 @@
+Enregistrez chaque vente hors ligne. Voyez vos frais de stand s'amortir en direct.
+
+BoothTally est conçu pour les créateurs, céramistes, ciriers, artistes et marchands de foires qui ont besoin d'un compteur rapide et lisible en plein soleil, fonctionnant sans réseau cellulaire, sans connexion obligatoire et sans publicité.
+
+FONCTIONNALITÉS CLÉS (VERSION GRATUITE 100% HORS LIGNE)
+• Pavé tactile à un pouce : Touchez des tuiles SKU à fort contraste avec retour haptique instantané, décompte de stock atomique et annulation en 1 appui.
+• Thermomètre de rentabilité en direct : Suivez en temps réel l'amortissement de vos frais de stand, de transport et des coûts de revient vers la Zone de Profit.
+• Répartition Espèces, Carte et Venmo/QR : Enregistre automatiquement les frais de carte tout en gardant les espèces et QR sans commission.
+• Alertes de stock bas sur table : Repérez les articles faibles avant que votre stand ne paraisse vide.
+• Exportation du journal de fin de journée : Partagez des feuilles CSV ou des résumés textuels directement depuis votre stand.
+• Widget d'écran d'accueil et raccourcis : Vérifiez les ventes brutes et l'équilibre restant sans ouvrir les menus.
+
+BOOTH-TALLY PRO (MISE À NIVEAU OPTIONNELLE)
+• Conseiller de réapprovisionnement et prix Gemini 2.5 Flash : Analyse la vitesse de vente (unités/h) et une photo optionnelle du stand pour suggérer des priorités de stock.
+• Synchronisation cloud multipareil : Sauvegarde Google facultative pour synchroniser les téléphones de vos assistants.
+• PDF de P&L de saison et taxes : Rapport de rentabilité multi-foire prêt pour le comptable.
+• Foires illimitées et matrice de variantes : Suivez les tailles, coloris et marges de gros sur toute votre saison de marchés.
+
+PROMESSE DE CONFIDENTIALITÉ
+Zéro publicité, zéro traqueur, zéro inscription obligatoire et zéro autorisation d'exécution sensible.

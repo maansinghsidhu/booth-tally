@@ -1,0 +1,1 @@
+Versão inicial 1.0.0: Painel tátil de SKU offline de um polegar, termômetro de equilíbrio em Canvas, divisão de pagamento em dinheiro/cartão/Pix, exportação CSV e texto, widget Glance e BoothTally Pro com consultor Gemini 2.5 Flash, PDF de temporada e sync em nuvem opcional.

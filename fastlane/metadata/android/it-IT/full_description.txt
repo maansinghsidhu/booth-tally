@@ -1,0 +1,20 @@
+Registra ogni vendita offline. Guarda il tuo stand andare in pareggio in tempo reale.
+
+BoothTally è progettato per artigiani, ceramisti, produttori di candele e venditori di mercatini che necessitano di un tastierino veloce, leggibile alla luce del sole e funzionante senza connessione o pubblicità.
+
+CARATTERISTICHE PRINCIPALI (VERSIONE GRATUITA 100% OFFLINE)
+• Tastierino tattile a un pollice: Tasti SKU ad alto contrasto con conferma haptica, conteggio scorte e annullamento con un tocco.
+• Termometro Pareggio Spese: Controlla in tempo reale il superamento di quote stand, viaggio e costi fissi verso la zona di utile netto.
+• Divisione Contanti, Carte e QR: Traccia automaticamente le commissioni bancarie separandole dai contanti.
+• Avvisi scorte basse: Monitora i prodotti in esaurimento sul bancone.
+• Esportazione registri di fine giornata: Condividi fogli CSV direttamente dal mercato.
+• Widget per schermata iniziale e scorciatoie rapide.
+
+BOOTH-TALLY PRO (AGGIORNAMENTO OPZIONALE)
+• Consulente Gemini 2.5 Flash: Analizza la velocità di vendita e le foto del banco per suggerire rifornimenti.
+• Sincronizzazione multi-dispositivo con Google Sign-In.
+• PDF GuV e IVA per commercialista.
+• Fiere stagionali illimitate e varianti.
+
+GARANZIA DI PRIVACY
+Zero annunci, zero traccianti, zero registrazioni obbligatorie.

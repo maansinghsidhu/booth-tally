@@ -112,7 +112,11 @@ fun TapPadScreen(
             ) {
                 Icon(Icons.Rounded.AttachMoney, contentDescription = null, modifier = Modifier.size(18.dp))
                 Spacer(modifier = Modifier.width(4.dp))
-                Text(stringResource(R.string.tap_pad_quick_sale), maxLines = 1)
+                Text(
+                    text = stringResource(R.string.tap_pad_quick_sale),
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
             }
         }
 
@@ -205,12 +209,16 @@ private fun SkuTapTile(
                 Surface(
                     shape = RoundedCornerShape(8.dp),
                     color = accent.copy(alpha = 0.14f),
+                    modifier = Modifier
+                        .weight(1f, fill = false)
+                        .padding(end = 6.dp),
                 ) {
                     Text(
                         text = sku.skuCode,
                         style = BoothMonoSmallStyle,
                         color = MaterialTheme.colorScheme.onSurface,
                         maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
                     )
                 }
@@ -229,6 +237,8 @@ private fun SkuTapTile(
                     text = stockText,
                     style = BoothMonoSmallStyle,
                     color = stockColor,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.testTag("sku_stock_${sku.id}"),
                 )
             }

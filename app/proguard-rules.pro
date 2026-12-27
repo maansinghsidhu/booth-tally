@@ -1,6 +1,7 @@
 # Kotlinx Serialization
--keepattributes *Annotation*, InnerClasses
+-keepattributes *Annotation*, InnerClasses, Signature
 -dontnote kotlinx.serialization.AnnotationsKt
+-keepclassmembers enum com.northfield.boothtally.domain.** { *; }
 -keepclassmembers class kotlinx.serialization.json.** {
     *** Companion;
 }

@@ -124,13 +124,13 @@
     <string name="pro_feature_ai">Consulente foto e riassortimento Gemini 2.5 Flash</string>
     <string name="pro_feature_sync">Sincronizzazione cloud tra più dispositivi</string>
     <string name="pro_feature_pdf">PDF GuV &amp; IVA per commercialista</string>
-    <string name="pro_feature_variants">Fiere stagionali e margini all'ingrosso illimitati</string>
+    <string name="pro_feature_variants">Fiere stagionali e margini all\'ingrosso illimitati</string>
 
     <string name="settings_appearance_title">Aspetto &amp; Accessibilità</string>
     <string name="settings_dynamic_color">Usa colori dinamici Material You</string>
     <string name="settings_dynamic_color_desc">Sostituisce la palette predefinita su Android 12+.</string>
     <string name="settings_sync_title">Backup Cloud e Sincronizzazione</string>
-    <string name="settings_sync_desc" formatted="false">Funziona offline senza account. Accedi con Google per sincronizzare l'inventario Pro tra gli assistenti.</string>
+    <string name="settings_sync_desc" formatted="false">Funziona offline senza account. Accedi con Google per sincronizzare l\'inventario Pro tra gli assistenti.</string>
     <string name="settings_sign_in_google">Accedi con Google</string>
     <string name="settings_sign_out">Esci</string>
     <string name="settings_sync_now">Sincronizza ora</string>
@@ -141,7 +141,7 @@
     <string name="settings_import_json">Importa backup JSON</string>
     <string name="settings_privacy_policy">Informativa sulla privacy</string>
     <string name="settings_debug_pro_title">Debug / Test Pro Preview</string>
-    <string name="settings_debug_pro_desc">Prova le funzioni Pro localmente per la verifica QA prima dell'acquisto.</string>
+    <string name="settings_debug_pro_desc">Prova le funzioni Pro localmente per la verifica QA prima dell\'acquisto.</string>
 
     <string name="action_save">Salva</string>
     <string name="action_cancel">Annulla</string>

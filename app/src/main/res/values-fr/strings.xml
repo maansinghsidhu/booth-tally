@@ -130,7 +130,7 @@
     <string name="settings_dynamic_color">Utiliser la couleur dynamique Material You</string>
     <string name="settings_dynamic_color_desc">Remplace la palette par défaut sur Android 12+.</string>
     <string name="settings_sync_title">Sauvegarde cloud et synchronisation</string>
-    <string name="settings_sync_desc" formatted="false">Fonctionne 100% hors ligne. Connectez-vous avec Google pour synchroniser l'inventaire Pro.</string>
+    <string name="settings_sync_desc" formatted="false">Fonctionne 100% hors ligne. Connectez-vous avec Google pour synchroniser l\'inventaire Pro.</string>
     <string name="settings_sign_in_google">Se connecter avec Google</string>
     <string name="settings_sign_out">Se déconnecter</string>
     <string name="settings_sync_now">Synchroniser maintenant</string>
@@ -140,8 +140,8 @@
     <string name="settings_export_json">Exporter la sauvegarde JSON</string>
     <string name="settings_import_json">Importer la sauvegarde JSON</string>
     <string name="settings_privacy_policy">Politique de confidentialité</string>
-    <string name="settings_debug_pro_title">Déboguer / Tester l'aperçu Pro</string>
-    <string name="settings_debug_pro_desc">Prévisualisez les fonctionnalités Pro localement avant l'achat sur Google Play.</string>
+    <string name="settings_debug_pro_title">Déboguer / Tester l\'aperçu Pro</string>
+    <string name="settings_debug_pro_desc">Prévisualisez les fonctionnalités Pro localement avant l\'achat sur Google Play.</string>
 
     <string name="action_save">Enregistrer</string>
     <string name="action_cancel">Annuler</string>

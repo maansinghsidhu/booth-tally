@@ -51,7 +51,19 @@ import com.northfield.boothtally.ui.theme.BoothMonoMediumStyle
 import com.northfield.boothtally.ui.theme.BoothMonoSmallStyle
 import com.northfield.boothtally.ui.theme.LocalBoothExtendedColors
 
-@OptIn(ExperimentalLayoutApi::class)
+data class StockAndFairActions(
+    val onEditFair: () -> Unit,
+    val onNewFair: () -> Unit,
+    val onSwitchFair: () -> Unit,
+    val onAddSku: () -> Unit,
+    val onEditSku: (MakerSku) -> Unit,
+    val onRestockSku: (MakerSku) -> Unit,
+    val onRequestDeleteSku: (MakerSku) -> Unit,
+    val onPickBoothPhoto: () -> Unit,
+    val onRunAiAdvisor: () -> Unit,
+    val onOpenPaywall: () -> Unit,
+)
+
 @Composable
 fun StockAndFairScreen(
     activeEvent: MarketEvent?,
@@ -60,20 +72,9 @@ fun StockAndFairScreen(
     lastAiAdvice: String,
     isAdvisorLoading: Boolean,
     selectedBoothPhotoUri: Uri?,
-    onEditFair: () -> Unit,
-    onNewFair: () -> Unit,
-    onSwitchFair: () -> Unit,
-    onAddSku: () -> Unit,
-    onEditSku: (MakerSku) -> Unit,
-    onRestockSku: (MakerSku) -> Unit,
-    onRequestDeleteSku: (MakerSku) -> Unit,
-    onPickBoothPhoto: () -> Unit,
-    onRunAiAdvisor: () -> Unit,
-    onOpenPaywall: () -> Unit,
+    actions: StockAndFairActions,
     modifier: Modifier = Modifier,
 ) {
-    val extended = LocalBoothExtendedColors.current
-
     LazyColumn(
         modifier = modifier.fillMaxSize(),
         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
@@ -81,197 +82,25 @@ fun StockAndFairScreen(
     ) {
         if (activeEvent != null) {
             item {
-                Surface(
-                    shape = RoundedCornerShape(18.dp),
-                    color = MaterialTheme.colorScheme.surface,
-                    border = BorderStroke(1.dp, extended.cardBorder),
-                ) {
-                    Column(modifier = Modifier.padding(16.dp)) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Icon(
-                                Icons.Rounded.Storefront,
-                                contentDescription = null,
-                                tint = MaterialTheme.colorScheme.primary,
-                            )
-                            Spacer(modifier = Modifier.width(8.dp))
-                            Text(
-                                text = stringResource(R.string.fair_section_title),
-                                style = MaterialTheme.typography.titleMedium,
-                            )
-                        }
-                        Spacer(modifier = Modifier.height(6.dp))
-                        Text(text = activeEvent.name, style = MaterialTheme.typography.titleLarge)
-                        Text(
-                            text = activeEvent.location,
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
-                        Spacer(modifier = Modifier.height(8.dp))
-                        Text(
-                            text = "${stringResource(R.string.fair_booth_fee_label)}: " +
-                                "${MarketPnlEngine.formatCurrency(activeEvent.boothFeeCents)} · " +
-                                "${stringResource(R.string.fair_travel_label)}: " +
-                                MarketPnlEngine.formatCurrency(activeEvent.travelExpenseCents),
-                            style = BoothMonoSmallStyle,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
-                        Spacer(modifier = Modifier.height(10.dp))
-                        FlowRow(
-                            horizontalArrangement = Arrangement.spacedBy(8.dp),
-                            verticalArrangement = Arrangement.spacedBy(8.dp),
-                        ) {
-                            FilledTonalButton(
-                                onClick = onEditFair,
-                                modifier = Modifier
-                                    .heightIn(min = 48.dp)
-                                    .testTag("btn_edit_fair_costs"),
-                            ) {
-                                Text(stringResource(R.string.fair_edit_costs))
-                            }
-                            OutlinedButton(
-                                onClick = onSwitchFair,
-                                modifier = Modifier
-                                    .heightIn(min = 48.dp)
-                                    .testTag("btn_switch_fair"),
-                            ) {
-                                Text(stringResource(R.string.fair_switch_button))
-                            }
-                            OutlinedButton(
-                                onClick = onNewFair,
-                                modifier = Modifier
-                                    .heightIn(min = 48.dp)
-                                    .testTag("btn_new_fair"),
-                            ) {
-                                Text(stringResource(R.string.fair_new_button))
-                            }
-                        }
-                    }
-                }
+                ActiveFairCard(
+                    activeEvent = activeEvent,
+                    onEditFair = actions.onEditFair,
+                    onSwitchFair = actions.onSwitchFair,
+                    onNewFair = actions.onNewFair,
+                )
             }
         }
-
         item {
-            Surface(
-                shape = RoundedCornerShape(18.dp),
-                color = MaterialTheme.colorScheme.surface,
-                border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary.copy(alpha = 0.4f)),
-            ) {
-                Column(modifier = Modifier.padding(16.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Row(
-                            modifier = Modifier.weight(1f),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            Icon(
-                                Icons.Rounded.AutoAwesome,
-                                contentDescription = null,
-                                tint = MaterialTheme.colorScheme.secondary,
-                            )
-                            Spacer(modifier = Modifier.width(8.dp))
-                            Text(
-                                text = stringResource(R.string.ai_advisor_title),
-                                style = MaterialTheme.typography.titleMedium,
-                            )
-                        }
-                        Surface(
-                            shape = RoundedCornerShape(8.dp),
-                            color = MaterialTheme.colorScheme.secondaryContainer,
-                        ) {
-                            Text(
-                                text = stringResource(R.string.ai_pro_badge),
-                                style = MaterialTheme.typography.labelMedium,
-                                color = MaterialTheme.colorScheme.onSecondaryContainer,
-                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
-                            )
-                        }
-                    }
-                    Spacer(modifier = Modifier.height(6.dp))
-                    Text(
-                        text = stringResource(R.string.ai_advisor_subtitle),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                    Spacer(modifier = Modifier.height(10.dp))
-
-                    FlowRow(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        verticalArrangement = Arrangement.spacedBy(8.dp),
-                    ) {
-                        OutlinedButton(
-                            onClick = {
-                                if (appTier == AppTier.PRO) onPickBoothPhoto() else onOpenPaywall()
-                            },
-                            modifier = Modifier
-                                .heightIn(min = 48.dp)
-                                .testTag("btn_pick_booth_photo"),
-                        ) {
-                            Icon(Icons.Rounded.PhotoCamera, contentDescription = null, modifier = Modifier.size(18.dp))
-                            Spacer(modifier = Modifier.width(6.dp))
-                            Text(
-                                text = stringResource(
-                                    if (selectedBoothPhotoUri != null) {
-                                        R.string.ai_photo_attached
-                                    } else {
-                                        R.string.ai_pick_photo
-                                    },
-                                ),
-                            )
-                        }
-
-                        Button(
-                            enabled = !isAdvisorLoading,
-                            onClick = {
-                                if (appTier == AppTier.PRO) onRunAiAdvisor() else onOpenPaywall()
-                            },
-                            modifier = Modifier
-                                .heightIn(min = 48.dp)
-                                .testTag("btn_run_ai_advisor"),
-                        ) {
-                            if (isAdvisorLoading) {
-                                CircularProgressIndicator(
-                                    modifier = Modifier.size(18.dp),
-                                    strokeWidth = 2.dp,
-                                    color = MaterialTheme.colorScheme.onPrimary,
-                                )
-                                Spacer(modifier = Modifier.width(8.dp))
-                                Text(stringResource(R.string.ai_running))
-                            } else {
-                                Text(stringResource(R.string.ai_run_analysis))
-                            }
-                        }
-                    }
-
-                    if (lastAiAdvice.isNotBlank()) {
-                        Spacer(modifier = Modifier.height(10.dp))
-                        Surface(
-                            shape = RoundedCornerShape(12.dp),
-                            color = MaterialTheme.colorScheme.surfaceVariant,
-                        ) {
-                            Text(
-                                text = lastAiAdvice,
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                modifier = Modifier
-                                    .padding(12.dp)
-                                    .testTag("text_ai_advisor_result"),
-                            )
-                        }
-                    } else {
-                        Spacer(modifier = Modifier.height(6.dp))
-                        Text(
-                            text = stringResource(R.string.ai_offline_mode_note),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
-                    }
-                }
-            }
+            AiAdvisorCard(
+                appTier = appTier,
+                lastAiAdvice = lastAiAdvice,
+                isAdvisorLoading = isAdvisorLoading,
+                selectedBoothPhotoUri = selectedBoothPhotoUri,
+                onPickBoothPhoto = actions.onPickBoothPhoto,
+                onRunAiAdvisor = actions.onRunAiAdvisor,
+                onOpenPaywall = actions.onOpenPaywall,
+            )
         }
-
         item {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -284,7 +113,7 @@ fun StockAndFairScreen(
                     modifier = Modifier.weight(1f),
                 )
                 FilledTonalButton(
-                    onClick = onAddSku,
+                    onClick = actions.onAddSku,
                     modifier = Modifier
                         .heightIn(min = 48.dp)
                         .testTag("btn_inventory_add_sku"),
@@ -295,14 +124,194 @@ fun StockAndFairScreen(
                 }
             }
         }
-
         items(skus, key = { it.id }) { sku ->
             InventorySkuCard(
                 sku = sku,
-                onRestock = { onRestockSku(sku) },
-                onEdit = { onEditSku(sku) },
-                onDelete = { onRequestDeleteSku(sku) },
+                onRestock = { actions.onRestockSku(sku) },
+                onEdit = { actions.onEditSku(sku) },
+                onDelete = { actions.onRequestDeleteSku(sku) },
             )
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun ActiveFairCard(
+    activeEvent: MarketEvent,
+    onEditFair: () -> Unit,
+    onSwitchFair: () -> Unit,
+    onNewFair: () -> Unit,
+) {
+    Surface(
+        shape = RoundedCornerShape(18.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, LocalBoothExtendedColors.current.cardBorder),
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Rounded.Storefront, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+                Spacer(modifier = Modifier.width(8.dp))
+                Text(text = stringResource(R.string.fair_section_title), style = MaterialTheme.typography.titleMedium)
+            }
+            Spacer(modifier = Modifier.height(6.dp))
+            Text(text = activeEvent.name, style = MaterialTheme.typography.titleLarge)
+            Text(
+                text = activeEvent.location,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(modifier = Modifier.height(8.dp))
+            Text(
+                text = "${stringResource(R.string.fair_booth_fee_label)}: " +
+                    "${MarketPnlEngine.formatCurrency(activeEvent.boothFeeCents)} · " +
+                    "${stringResource(R.string.fair_travel_label)}: " +
+                    MarketPnlEngine.formatCurrency(activeEvent.travelExpenseCents),
+                style = BoothMonoSmallStyle,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(modifier = Modifier.height(10.dp))
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                FilledTonalButton(
+                    onClick = onEditFair,
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .testTag("btn_edit_fair_costs"),
+                ) {
+                    Text(stringResource(R.string.fair_edit_costs))
+                }
+                OutlinedButton(
+                    onClick = onSwitchFair,
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .testTag("btn_switch_fair"),
+                ) {
+                    Text(stringResource(R.string.fair_switch_button))
+                }
+                OutlinedButton(
+                    onClick = onNewFair,
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .testTag("btn_new_fair"),
+                ) {
+                    Text(stringResource(R.string.fair_new_button))
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun AiAdvisorCard(
+    appTier: AppTier,
+    lastAiAdvice: String,
+    isAdvisorLoading: Boolean,
+    selectedBoothPhotoUri: Uri?,
+    onPickBoothPhoto: () -> Unit,
+    onRunAiAdvisor: () -> Unit,
+    onOpenPaywall: () -> Unit,
+) {
+    Surface(
+        shape = RoundedCornerShape(18.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary.copy(alpha = 0.4f)),
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Row(modifier = Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        Icons.Rounded.AutoAwesome,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.secondary,
+                    )
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text(text = stringResource(R.string.ai_advisor_title), style = MaterialTheme.typography.titleMedium)
+                }
+                Surface(
+                    shape = RoundedCornerShape(8.dp),
+                    color = MaterialTheme.colorScheme.secondaryContainer,
+                ) {
+                    Text(
+                        text = stringResource(R.string.ai_pro_badge),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSecondaryContainer,
+                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
+                    )
+                }
+            }
+            Spacer(modifier = Modifier.height(6.dp))
+            Text(
+                text = stringResource(R.string.ai_advisor_subtitle),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(modifier = Modifier.height(10.dp))
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                OutlinedButton(
+                    onClick = { if (appTier == AppTier.PRO) onPickBoothPhoto() else onOpenPaywall() },
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .testTag("btn_pick_booth_photo"),
+                ) {
+                    Icon(Icons.Rounded.PhotoCamera, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(
+                        stringResource(
+                            if (selectedBoothPhotoUri != null) R.string.ai_photo_attached else R.string.ai_pick_photo,
+                        ),
+                    )
+                }
+                Button(
+                    enabled = !isAdvisorLoading,
+                    onClick = { if (appTier == AppTier.PRO) onRunAiAdvisor() else onOpenPaywall() },
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .testTag("btn_run_ai_advisor"),
+                ) {
+                    if (isAdvisorLoading) {
+                        CircularProgressIndicator(
+                            modifier = Modifier.size(18.dp),
+                            strokeWidth = 2.dp,
+                            color = MaterialTheme.colorScheme.onPrimary,
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(stringResource(R.string.ai_running))
+                    } else {
+                        Text(stringResource(R.string.ai_run_analysis))
+                    }
+                }
+            }
+            if (lastAiAdvice.isNotBlank()) {
+                Spacer(modifier = Modifier.height(10.dp))
+                Surface(shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.surfaceVariant) {
+                    Text(
+                        text = lastAiAdvice,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier
+                            .padding(12.dp)
+                            .testTag("text_ai_advisor_result"),
+                    )
+                }
+            } else {
+                Spacer(modifier = Modifier.height(6.dp))
+                Text(
+                    text = stringResource(R.string.ai_offline_mode_note),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
         }
     }
 }
@@ -314,11 +323,10 @@ private fun InventorySkuCard(
     onEdit: () -> Unit,
     onDelete: () -> Unit,
 ) {
-    val extended = LocalBoothExtendedColors.current
     Surface(
         shape = RoundedCornerShape(16.dp),
         color = MaterialTheme.colorScheme.surface,
-        border = BorderStroke(1.dp, extended.cardBorder),
+        border = BorderStroke(1.dp, LocalBoothExtendedColors.current.cardBorder),
     ) {
         Column(modifier = Modifier.padding(14.dp)) {
             Row(
@@ -360,23 +368,14 @@ private fun InventorySkuCard(
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    TextButton(
-                        onClick = onRestock,
-                        modifier = Modifier.heightIn(min = 48.dp),
-                    ) {
+                    TextButton(onClick = onRestock, modifier = Modifier.heightIn(min = 48.dp)) {
                         Text(stringResource(R.string.sku_restock_plus_five))
                     }
                     IconButton(onClick = onEdit, modifier = Modifier.size(48.dp)) {
-                        Icon(
-                            Icons.Rounded.Edit,
-                            contentDescription = stringResource(R.string.action_save),
-                        )
+                        Icon(Icons.Rounded.Edit, contentDescription = stringResource(R.string.action_save))
                     }
                     IconButton(onClick = onDelete, modifier = Modifier.size(48.dp)) {
-                        Icon(
-                            Icons.Rounded.DeleteOutline,
-                            contentDescription = stringResource(R.string.action_delete),
-                        )
+                        Icon(Icons.Rounded.DeleteOutline, contentDescription = stringResource(R.string.action_delete))
                     }
                 }
             }

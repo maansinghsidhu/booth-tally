@@ -250,7 +250,8 @@ object MarketPnlEngine {
                     val bundleCents = ((stat.sku.retailPriceCents * 2) * 0.90).roundToLong()
                     appendLine(
                         "- ${stat.sku.name} (0 sold, ${stat.sku.currentStock} on hand): " +
-                            "test a 2-for-${formatCurrency(bundleCents)} booth bundle or front-row eye-level placement.",
+                            "test a 2-for-${formatCurrency(bundleCents)} booth bundle " +
+                            "or front-row eye-level placement.",
                     )
                 }
             } else {

@@ -239,9 +239,10 @@ class BillingManager(
                 mutableBillingState.value = mutableBillingState.value.copy(statusMessage = null)
             }
             else -> {
-                mutableBillingState.value = mutableBillingState.value.copy(
-                    statusMessage = billingResult.debugMessage.ifBlank { "Billing error ${billingResult.responseCode}" },
-                )
+                val msg = billingResult.debugMessage.ifBlank {
+                    "Billing error ${billingResult.responseCode}"
+                }
+                mutableBillingState.value = mutableBillingState.value.copy(statusMessage = msg)
             }
         }
     }

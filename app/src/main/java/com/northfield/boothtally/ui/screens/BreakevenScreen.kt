@@ -59,197 +59,27 @@ fun BreakevenScreen(
     modifier: Modifier = Modifier,
 ) {
     if (summary == null) return
-    val extended = LocalBoothExtendedColors.current
 
     LazyColumn(
         modifier = modifier.fillMaxSize(),
         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
+        item { BreakevenThermometerCanvas(summary = summary) }
+        item { PnlBreakdownCard(summary = summary) }
+        item { TenderSplitCard(summary = summary) }
         item {
-            BreakevenThermometerCanvas(summary = summary)
+            ExportActionsCard(
+                appTier = appTier,
+                onExportCsv = onExportCsv,
+                onExportPlainText = onExportPlainText,
+                onExportSeasonPdf = onExportSeasonPdf,
+                onOpenPaywall = onOpenPaywall,
+            )
         }
-
-        item {
-            Surface(
-                shape = RoundedCornerShape(18.dp),
-                color = MaterialTheme.colorScheme.surface,
-                border = BorderStroke(1.dp, extended.cardBorder),
-            ) {
-                Column(modifier = Modifier.padding(16.dp)) {
-                    Text(
-                        text = stringResource(R.string.pnl_breakdown_title),
-                        style = MaterialTheme.typography.titleMedium,
-                    )
-                    Spacer(modifier = Modifier.height(10.dp))
-
-                    PnlLineRow(
-                        label = stringResource(R.string.pnl_gross_sales, summary.totalTapCount),
-                        value = MarketPnlEngine.formatCurrency(summary.grossSalesCents),
-                        valueColor = MaterialTheme.colorScheme.primary,
-                    )
-                    PnlLineRow(
-                        label = stringResource(R.string.pnl_item_cogs),
-                        value = "-${MarketPnlEngine.formatCurrency(summary.totalCogsCents)}",
-                    )
-                    PnlLineRow(
-                        label = stringResource(R.string.pnl_booth_fee),
-                        value = "-${MarketPnlEngine.formatCurrency(summary.event.boothFeeCents)}",
-                    )
-                    PnlLineRow(
-                        label = stringResource(R.string.pnl_travel_expense),
-                        value = "-${MarketPnlEngine.formatCurrency(summary.event.travelExpenseCents)}",
-                    )
-                    PnlLineRow(
-                        label = stringResource(R.string.pnl_card_fees),
-                        value = "-${MarketPnlEngine.formatCurrency(summary.cardProcessingFeesCents)}",
-                    )
-
-                    HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
-
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Text(
-                            text = stringResource(R.string.pnl_net_profit),
-                            style = MaterialTheme.typography.titleMedium,
-                        )
-                        Text(
-                            text = MarketPnlEngine.formatCurrency(summary.netBoothProfitCents),
-                            style = BoothMonoLargeStyle,
-                            color = if (summary.netBoothProfitCents >= 0L) {
-                                extended.profitAccent
-                            } else {
-                                MaterialTheme.colorScheme.error
-                            },
-                            modifier = Modifier.testTag("text_net_booth_profit"),
-                        )
-                    }
-                    Spacer(modifier = Modifier.height(6.dp))
-                    PnlLineRow(
-                        label = stringResource(
-                            R.string.pnl_est_sales_tax,
-                            MarketPnlEngine.formatBpsAsPercent(summary.event.salesTaxRateBps),
-                        ),
-                        value = MarketPnlEngine.formatCurrency(summary.estimatedSalesTaxCents),
-                    )
-                }
-            }
-        }
-
-        item {
-            Surface(
-                shape = RoundedCornerShape(18.dp),
-                color = MaterialTheme.colorScheme.surface,
-                border = BorderStroke(1.dp, extended.cardBorder),
-            ) {
-                Column(modifier = Modifier.padding(16.dp)) {
-                    Text(
-                        text = stringResource(R.string.tender_split_title),
-                        style = MaterialTheme.typography.titleMedium,
-                    )
-                    Spacer(modifier = Modifier.height(8.dp))
-                    PnlLineRow(
-                        label = "${stringResource(R.string.tender_cash)} (${summary.cashTapCount})",
-                        value = MarketPnlEngine.formatCurrency(summary.cashSalesCents),
-                    )
-                    PnlLineRow(
-                        label = "${stringResource(R.string.tender_card)} (${summary.cardTapCount})",
-                        value = MarketPnlEngine.formatCurrency(summary.cardSalesCents),
-                    )
-                    PnlLineRow(
-                        label = "${stringResource(R.string.tender_venmo)} (${summary.venmoTapCount})",
-                        value = MarketPnlEngine.formatCurrency(summary.venmoSalesCents),
-                    )
-                }
-            }
-        }
-
-        item {
-            Surface(
-                shape = RoundedCornerShape(18.dp),
-                color = MaterialTheme.colorScheme.surface,
-                border = BorderStroke(1.dp, extended.cardBorder),
-            ) {
-                Column(
-                    modifier = Modifier.padding(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
-                ) {
-                    Text(
-                        text = stringResource(R.string.export_section_title),
-                        style = MaterialTheme.typography.titleMedium,
-                    )
-                    Button(
-                        onClick = onExportCsv,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .heightIn(min = 48.dp)
-                            .testTag("btn_export_csv"),
-                    ) {
-                        Icon(Icons.Rounded.FileDownload, contentDescription = null, modifier = Modifier.size(18.dp))
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Text(stringResource(R.string.export_csv_button))
-                    }
-                    OutlinedButton(
-                        onClick = onExportPlainText,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .heightIn(min = 48.dp)
-                            .testTag("btn_export_text"),
-                    ) {
-                        Icon(Icons.Rounded.Share, contentDescription = null, modifier = Modifier.size(18.dp))
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Text(stringResource(R.string.export_text_button))
-                    }
-                    OutlinedButton(
-                        onClick = {
-                            if (appTier == AppTier.PRO) onExportSeasonPdf() else onOpenPaywall()
-                        },
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .heightIn(min = 48.dp)
-                            .testTag("btn_export_season_pdf"),
-                    ) {
-                        Icon(Icons.Rounded.PictureAsPdf, contentDescription = null, modifier = Modifier.size(18.dp))
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Text(stringResource(R.string.export_pdf_button))
-                    }
-                }
-            }
-        }
-
         if (appTier == AppTier.PRO && seasonSummary != null) {
-            item {
-                Surface(
-                    shape = RoundedCornerShape(18.dp),
-                    color = MaterialTheme.colorScheme.secondaryContainer,
-                ) {
-                    Column(modifier = Modifier.padding(16.dp)) {
-                        Text(
-                            text = stringResource(R.string.season_summary_title),
-                            style = MaterialTheme.typography.titleMedium,
-                            color = MaterialTheme.colorScheme.onSecondaryContainer,
-                        )
-                        Spacer(modifier = Modifier.height(8.dp))
-                        PnlLineRow(
-                            label = stringResource(R.string.ribbon_gross_sales),
-                            value = MarketPnlEngine.formatCurrency(seasonSummary.totalGrossSalesCents),
-                            labelColor = MaterialTheme.colorScheme.onSecondaryContainer,
-                            valueColor = MaterialTheme.colorScheme.onSecondaryContainer,
-                        )
-                        PnlLineRow(
-                            label = stringResource(R.string.pnl_net_profit),
-                            value = MarketPnlEngine.formatCurrency(seasonSummary.totalNetProfitCents),
-                            labelColor = MaterialTheme.colorScheme.onSecondaryContainer,
-                            valueColor = MaterialTheme.colorScheme.onSecondaryContainer,
-                        )
-                    }
-                }
-            }
+            item { SeasonSummaryCard(seasonSummary = seasonSummary) }
         }
-
         item {
             Text(
                 text = stringResource(R.string.velocity_title),
@@ -257,7 +87,6 @@ fun BreakevenScreen(
                 modifier = Modifier.padding(top = 4.dp),
             )
         }
-
         if (summary.skuStats.all { it.unitsSold == 0 }) {
             item {
                 Text(
@@ -275,6 +104,178 @@ fun BreakevenScreen(
 }
 
 @Composable
+private fun PnlBreakdownCard(summary: MarketPnlSummary) {
+    val extended = LocalBoothExtendedColors.current
+    Surface(
+        shape = RoundedCornerShape(18.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, extended.cardBorder),
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text(text = stringResource(R.string.pnl_breakdown_title), style = MaterialTheme.typography.titleMedium)
+            Spacer(modifier = Modifier.height(10.dp))
+            PnlLineRow(
+                label = stringResource(R.string.pnl_gross_sales, summary.totalTapCount),
+                value = MarketPnlEngine.formatCurrency(summary.grossSalesCents),
+                valueColor = MaterialTheme.colorScheme.primary,
+            )
+            PnlLineRow(
+                label = stringResource(R.string.pnl_item_cogs),
+                value = "-${MarketPnlEngine.formatCurrency(summary.totalCogsCents)}",
+            )
+            PnlLineRow(
+                label = stringResource(R.string.pnl_booth_fee),
+                value = "-${MarketPnlEngine.formatCurrency(summary.event.boothFeeCents)}",
+            )
+            PnlLineRow(
+                label = stringResource(R.string.pnl_travel_expense),
+                value = "-${MarketPnlEngine.formatCurrency(summary.event.travelExpenseCents)}",
+            )
+            PnlLineRow(
+                label = stringResource(R.string.pnl_card_fees),
+                value = "-${MarketPnlEngine.formatCurrency(summary.cardProcessingFeesCents)}",
+            )
+            HorizontalDivider(modifier = Modifier.padding(vertical = 8.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(text = stringResource(R.string.pnl_net_profit), style = MaterialTheme.typography.titleMedium)
+                Text(
+                    text = MarketPnlEngine.formatCurrency(summary.netBoothProfitCents),
+                    style = BoothMonoLargeStyle,
+                    color = if (summary.netBoothProfitCents >= 0L) {
+                        extended.profitAccent
+                    } else {
+                        MaterialTheme.colorScheme.error
+                    },
+                    modifier = Modifier.testTag("text_net_booth_profit"),
+                )
+            }
+            Spacer(modifier = Modifier.height(6.dp))
+            PnlLineRow(
+                label = stringResource(
+                    R.string.pnl_est_sales_tax,
+                    MarketPnlEngine.formatBpsAsPercent(summary.event.salesTaxRateBps),
+                ),
+                value = MarketPnlEngine.formatCurrency(summary.estimatedSalesTaxCents),
+            )
+        }
+    }
+}
+
+@Composable
+private fun TenderSplitCard(summary: MarketPnlSummary) {
+    Surface(
+        shape = RoundedCornerShape(18.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, LocalBoothExtendedColors.current.cardBorder),
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text(text = stringResource(R.string.tender_split_title), style = MaterialTheme.typography.titleMedium)
+            Spacer(modifier = Modifier.height(8.dp))
+            PnlLineRow(
+                label = "${stringResource(R.string.tender_cash)} (${summary.cashTapCount})",
+                value = MarketPnlEngine.formatCurrency(summary.cashSalesCents),
+            )
+            PnlLineRow(
+                label = "${stringResource(R.string.tender_card)} (${summary.cardTapCount})",
+                value = MarketPnlEngine.formatCurrency(summary.cardSalesCents),
+            )
+            PnlLineRow(
+                label = "${stringResource(R.string.tender_venmo)} (${summary.venmoTapCount})",
+                value = MarketPnlEngine.formatCurrency(summary.venmoSalesCents),
+            )
+        }
+    }
+}
+
+@Composable
+private fun ExportActionsCard(
+    appTier: AppTier,
+    onExportCsv: () -> Unit,
+    onExportPlainText: () -> Unit,
+    onExportSeasonPdf: () -> Unit,
+    onOpenPaywall: () -> Unit,
+) {
+    Surface(
+        shape = RoundedCornerShape(18.dp),
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, LocalBoothExtendedColors.current.cardBorder),
+    ) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            Text(text = stringResource(R.string.export_section_title), style = MaterialTheme.typography.titleMedium)
+            Button(
+                onClick = onExportCsv,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = 48.dp)
+                    .testTag("btn_export_csv"),
+            ) {
+                Icon(Icons.Rounded.FileDownload, contentDescription = null, modifier = Modifier.size(18.dp))
+                Spacer(modifier = Modifier.width(8.dp))
+                Text(stringResource(R.string.export_csv_button))
+            }
+            OutlinedButton(
+                onClick = onExportPlainText,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = 48.dp)
+                    .testTag("btn_export_text"),
+            ) {
+                Icon(Icons.Rounded.Share, contentDescription = null, modifier = Modifier.size(18.dp))
+                Spacer(modifier = Modifier.width(8.dp))
+                Text(stringResource(R.string.export_text_button))
+            }
+            OutlinedButton(
+                onClick = { if (appTier == AppTier.PRO) onExportSeasonPdf() else onOpenPaywall() },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = 48.dp)
+                    .testTag("btn_export_season_pdf"),
+            ) {
+                Icon(Icons.Rounded.PictureAsPdf, contentDescription = null, modifier = Modifier.size(18.dp))
+                Spacer(modifier = Modifier.width(8.dp))
+                Text(stringResource(R.string.export_pdf_button))
+            }
+        }
+    }
+}
+
+@Composable
+private fun SeasonSummaryCard(seasonSummary: SeasonPnlSummary) {
+    Surface(
+        shape = RoundedCornerShape(18.dp),
+        color = MaterialTheme.colorScheme.secondaryContainer,
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text(
+                text = stringResource(R.string.season_summary_title),
+                style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.onSecondaryContainer,
+            )
+            Spacer(modifier = Modifier.height(8.dp))
+            PnlLineRow(
+                label = stringResource(R.string.ribbon_gross_sales),
+                value = MarketPnlEngine.formatCurrency(seasonSummary.totalGrossSalesCents),
+                labelColor = MaterialTheme.colorScheme.onSecondaryContainer,
+                valueColor = MaterialTheme.colorScheme.onSecondaryContainer,
+            )
+            PnlLineRow(
+                label = stringResource(R.string.pnl_net_profit),
+                value = MarketPnlEngine.formatCurrency(seasonSummary.totalNetProfitCents),
+                labelColor = MaterialTheme.colorScheme.onSecondaryContainer,
+                valueColor = MaterialTheme.colorScheme.onSecondaryContainer,
+            )
+        }
+    }
+}
+
+@Composable
 private fun PnlLineRow(
     label: String,
     value: String,
@@ -287,17 +288,8 @@ private fun PnlLineRow(
             .padding(vertical = 3.dp),
         horizontalArrangement = Arrangement.SpaceBetween,
     ) {
-        Text(
-            text = label,
-            style = MaterialTheme.typography.bodyMedium,
-            color = labelColor,
-            modifier = Modifier.weight(1f),
-        )
-        Text(
-            text = value,
-            style = BoothMonoMediumStyle,
-            color = valueColor,
-        )
+        Text(text = label, style = MaterialTheme.typography.bodyMedium, color = labelColor, modifier = Modifier.weight(1f))
+        Text(text = value, style = BoothMonoMediumStyle, color = valueColor)
     }
 }
 
@@ -317,10 +309,7 @@ private fun VelocityStatRow(stat: SkuVelocityStat) {
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = stat.sku.name,
-                    style = MaterialTheme.typography.titleSmall,
-                )
+                Text(text = stat.sku.name, style = MaterialTheme.typography.titleSmall)
                 Text(
                     text = stringResource(R.string.velocity_sell_through, stat.sellThroughPercent),
                     style = BoothMonoSmallStyle,
@@ -334,10 +323,7 @@ private fun VelocityStatRow(stat: SkuVelocityStat) {
                     color = MaterialTheme.colorScheme.primary,
                 )
                 Text(
-                    text = stringResource(
-                        R.string.velocity_rate,
-                        String.format(Locale.US, "%.1f", stat.unitsPerHour),
-                    ),
+                    text = stringResource(R.string.velocity_rate, String.format(Locale.US, "%.1f", stat.unitsPerHour)),
                     style = BoothMonoSmallStyle,
                     color = extended.profitAccent,
                 )

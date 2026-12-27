@@ -61,12 +61,15 @@ class BoothAiAdvisorService(private val context: Context) {
 
     private fun buildPrompt(summary: MarketPnlSummary, hasPhoto: Boolean): String {
         val skuLines = summary.skuStats.take(12).joinToString("\n") { stat ->
-            "- ${stat.sku.name} (${stat.sku.skuCode}): price=${MarketPnlEngine.formatCurrency(stat.sku.retailPriceCents)}, " +
-                "cogs=${MarketPnlEngine.formatCurrency(stat.sku.cogsCents)}, sold=${stat.unitsSold}, " +
-                "stockLeft=${stat.sku.currentStock}, rate=${"%.1f".format(stat.unitsPerHour)}/hr"
+            val price = MarketPnlEngine.formatCurrency(stat.sku.retailPriceCents)
+            val cogs = MarketPnlEngine.formatCurrency(stat.sku.cogsCents)
+            val rate = "%.1f".format(stat.unitsPerHour)
+            "- ${stat.sku.name} (${stat.sku.skuCode}): price=$price, " +
+                "cogs=$cogs, sold=${stat.unitsSold}, stockLeft=${stat.sku.currentStock}, rate=$rate/hr"
         }
         val photoInstruction = if (hasPhoto) {
-            "Also inspect the attached booth-table photo for display height, eye-level placement, signage clarity, and bundle opportunities."
+            "Also inspect the attached booth-table photo for display height, " +
+                "eye-level placement, signage clarity, and bundle opportunities."
         } else {
             "No booth photo attached; base visual merchandising advice on SKU price tiers and sell-through."
         }

@@ -1,5 +1,6 @@
 package com.northfield.boothtally.domain
 
+import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -118,7 +119,9 @@ object CsvSanitizer {
             } else {
                 ImportValidationResult.Valid(decoded)
             }
-        } catch (ex: Exception) {
+        } catch (ex: SerializationException) {
+            ImportValidationResult.Invalid("Invalid BoothTally backup JSON: ${ex.message ?: "parse error"}")
+        } catch (ex: IllegalArgumentException) {
             ImportValidationResult.Invalid("Invalid BoothTally backup JSON: ${ex.message ?: "parse error"}")
         }
     }

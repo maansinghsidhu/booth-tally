@@ -107,9 +107,10 @@ object SeasonPdfExporter {
         y += 18f
         for (summary in eventSummaries.take(16)) {
             if (y > PAGE_HEIGHT - 48) break
-            val line = "${summary.event.name.take(26)} | Gross ${MarketPnlEngine.formatCurrency(summary.grossSalesCents)} " +
-                "| Net ${MarketPnlEngine.formatCurrency(summary.netBoothProfitCents)} " +
-                "| Tax ${MarketPnlEngine.formatCurrency(summary.estimatedSalesTaxCents)}"
+            val grossStr = MarketPnlEngine.formatCurrency(summary.grossSalesCents)
+            val netStr = MarketPnlEngine.formatCurrency(summary.netBoothProfitCents)
+            val taxStr = MarketPnlEngine.formatCurrency(summary.estimatedSalesTaxCents)
+            val line = "${summary.event.name.take(26)} | Gross $grossStr | Net $netStr | Tax $taxStr"
             canvas.drawText(line, MARGIN_X, y, bodyPaint)
             y += 16f
         }

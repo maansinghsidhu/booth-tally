@@ -48,7 +48,10 @@ interface BoothDao {
     @Upsert
     suspend fun upsertSales(sales: List<BoothSaleLogEntity>)
 
-    @Query("UPDATE maker_skus SET currentStock = MAX(0, currentStock - :qty), updatedAtEpochMs = :now WHERE id = :skuId")
+    @Query(
+        "UPDATE maker_skus SET currentStock = MAX(0, currentStock - :qty), " +
+            "updatedAtEpochMs = :now WHERE id = :skuId",
+    )
     suspend fun decrementSkuStock(skuId: String, qty: Int, now: Long)
 
     @Query("UPDATE maker_skus SET currentStock = currentStock + :qty, updatedAtEpochMs = :now WHERE id = :skuId")

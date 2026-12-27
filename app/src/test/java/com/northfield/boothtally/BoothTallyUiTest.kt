@@ -60,7 +60,7 @@ class BoothTallyUiTest {
         composeRule.onNodeWithTag("settings_list")
             .performScrollToNode(hasTestTag("text_pro_tier_status"))
         composeRule.waitUntil(timeoutMillis = 5_000) {
-            composeRule.onAllNodesWithTag("text_pro_tier_status")
+            composeRule.onAllNodesWithText("Pro Active", substring = true)
                 .fetchSemanticsNodes().isNotEmpty()
         }
         composeRule.onNodeWithTag("text_pro_tier_status").assertTextContains("Pro Active")

@@ -9,10 +9,10 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.TrendingUp
 import androidx.compose.material.icons.rounded.GridView
 import androidx.compose.material.icons.rounded.Inventory2
 import androidx.compose.material.icons.rounded.Settings
-import androidx.compose.material.icons.rounded.TrendingUp
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -214,7 +214,7 @@ private fun BoothBottomBar(
         NavigationBarItem(
             selected = selectedTab == BoothTab.BREAKEVEN,
             onClick = { onSelectTab(BoothTab.BREAKEVEN) },
-            icon = { Icon(Icons.Rounded.TrendingUp, contentDescription = null) },
+            icon = { Icon(Icons.AutoMirrored.Rounded.TrendingUp, contentDescription = null) },
             label = { Text(stringResource(R.string.nav_breakeven), maxLines = 1) },
             modifier = Modifier.testTag("nav_breakeven"),
         )

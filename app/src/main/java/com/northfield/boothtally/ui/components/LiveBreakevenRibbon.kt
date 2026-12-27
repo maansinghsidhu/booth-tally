@@ -183,6 +183,43 @@ fun LiveBreakevenRibbon(
 }
 
 @Composable
+fun CompactMarketTopBar(
+    summary: MarketPnlSummary?,
+    modifier: Modifier = Modifier,
+) {
+    val extended = LocalBoothExtendedColors.current
+    Surface(
+        modifier = modifier.fillMaxWidth(),
+        color = MaterialTheme.colorScheme.surface,
+        tonalElevation = 2.dp,
+        border = BorderStroke(1.dp, extended.cardBorder),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .statusBarsPadding()
+                .padding(horizontal = 16.dp, vertical = 10.dp),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(
+                text = summary?.event?.name ?: stringResource(R.string.app_name),
+                style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.onSurface,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.weight(1f),
+            )
+            Text(
+                text = MarketPnlEngine.formatCurrency(summary?.grossSalesCents ?: 0L),
+                style = BoothMonoLargeStyle,
+                color = MaterialTheme.colorScheme.primary,
+            )
+        }
+    }
+}
+
+@Composable
 private fun TenderChip(
     label: String,
     selected: Boolean,

@@ -39,6 +39,7 @@ import com.northfield.boothtally.R
 import com.northfield.boothtally.data.export.SeasonPdfExporter
 import com.northfield.boothtally.domain.MakerSku
 import com.northfield.boothtally.domain.MarketEvent
+import com.northfield.boothtally.ui.components.CompactMarketTopBar
 import com.northfield.boothtally.ui.components.LiveBreakevenRibbon
 import com.northfield.boothtally.ui.modals.CustomSaleDialog
 import com.northfield.boothtally.ui.modals.DeleteSkuDialog
@@ -128,12 +129,16 @@ fun BoothTallyRoot(
                 .semantics { testTagsAsResourceId = true },
             snackbarHost = { SnackbarHost(hostState = snackbarHostState) },
             topBar = {
-                LiveBreakevenRibbon(
-                    summary = state.activeSummary,
-                    selectedTender = state.prefs.selectedTender,
-                    onSelectTender = viewModel::selectTender,
-                    onOpenBreakeven = { selectedTab = BoothTab.BREAKEVEN },
-                )
+                if (selectedTab == BoothTab.TAP_PAD) {
+                    LiveBreakevenRibbon(
+                        summary = state.activeSummary,
+                        selectedTender = state.prefs.selectedTender,
+                        onSelectTender = viewModel::selectTender,
+                        onOpenBreakeven = { selectedTab = BoothTab.BREAKEVEN },
+                    )
+                } else {
+                    CompactMarketTopBar(summary = state.activeSummary)
+                }
             },
             bottomBar = { BoothBottomBar(selectedTab = selectedTab, onSelectTab = { selectedTab = it }) },
         ) { innerPadding ->

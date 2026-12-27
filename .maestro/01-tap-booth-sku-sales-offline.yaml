@@ -1,0 +1,26 @@
+appId: com.northfield.boothtally
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "sku_tile_sku-stoneware-mug"
+    timeout: 10000
+- assertVisible: "$0.00"
+- tapOn:
+    id: "chip_tender_card"
+- tapOn:
+    id: "sku_tile_sku-stoneware-mug"
+- assertVisible: "$34.00"
+- assertVisible:
+    id: "btn_undo_last_sale"
+- takeScreenshot: "01-tap-pad-sale"
+- tapOn:
+    id: "btn_undo_last_sale"
+- assertVisible: "$0.00"
+- tapOn:
+    id: "sku_tile_sku-stoneware-mug"
+- tapOn:
+    id: "sku_tile_sku-soy-candle"
+- assertVisible: "$58.00"
+- takeScreenshot: "01-tap-pad-multi-sale"

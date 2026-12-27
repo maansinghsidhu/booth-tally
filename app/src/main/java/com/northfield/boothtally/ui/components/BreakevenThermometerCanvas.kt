@@ -6,7 +6,8 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -34,6 +35,7 @@ import com.northfield.boothtally.domain.MarketPnlSummary
 import com.northfield.boothtally.ui.theme.BoothMonoMediumStyle
 import com.northfield.boothtally.ui.theme.LocalBoothExtendedColors
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun BreakevenThermometerCanvas(
     summary: MarketPnlSummary,
@@ -147,9 +149,10 @@ fun BreakevenThermometerCanvas(
             }
 
             Spacer(modifier = Modifier.height(6.dp))
-            Row(
+            FlowRow(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
+                verticalArrangement = Arrangement.spacedBy(4.dp),
             ) {
                 Text(
                     text = "${stringResource(R.string.gauge_milestone_fee)} " +

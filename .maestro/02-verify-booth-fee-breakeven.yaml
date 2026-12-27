@@ -1,0 +1,30 @@
+appId: com.northfield.boothtally
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "sku_tile_sku-matcha-bowl"
+    timeout: 10000
+- tapOn:
+    id: "sku_tile_sku-matcha-bowl"
+- tapOn:
+    id: "sku_tile_sku-matcha-bowl"
+- tapOn:
+    id: "sku_tile_sku-matcha-bowl"
+- tapOn:
+    id: "sku_tile_sku-matcha-bowl"
+- assertVisible: "$192.00"
+- tapOn:
+    id: "nav_breakeven"
+- extendedWaitUntil:
+    visible:
+      id: "text_breakeven_zone"
+    timeout: 5000
+- takeScreenshot: "02-breakeven-thermometer"
+- scrollUntilVisible:
+    element:
+      id: "text_net_booth_profit"
+    direction: DOWN
+- assertVisible:
+    id: "text_net_booth_profit"

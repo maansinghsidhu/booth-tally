@@ -15,6 +15,7 @@ import com.northfield.boothtally.domain.MarketPnlEngine
 import com.northfield.boothtally.domain.MarketPnlSummary
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
 
 data class AiAdvisoryResult(
     val text: String,
@@ -37,19 +38,21 @@ class BoothAiAdvisorService(private val context: Context) {
         val promptText = buildPrompt(summary, hasPhoto = bitmap != null)
 
         val liveText = runCatching {
-            val model = Firebase.ai(backend = GenerativeBackend.googleAI())
-                .generativeModel("gemini-2.5-flash")
-            val response = if (bitmap != null) {
-                model.generateContent(
-                    content {
-                        image(bitmap)
-                        text(promptText)
-                    },
-                )
-            } else {
-                model.generateContent(promptText)
+            withTimeout(8_000L) {
+                val model = Firebase.ai(backend = GenerativeBackend.googleAI())
+                    .generativeModel("gemini-2.5-flash")
+                val response = if (bitmap != null) {
+                    model.generateContent(
+                        content {
+                            image(bitmap)
+                            text(promptText)
+                        },
+                    )
+                } else {
+                    model.generateContent(promptText)
+                }
+                response.text?.trim()?.takeIf { it.isNotEmpty() }
             }
-            response.text?.trim()?.takeIf { it.isNotEmpty() }
         }.getOrNull()
 
         if (liveText != null) {

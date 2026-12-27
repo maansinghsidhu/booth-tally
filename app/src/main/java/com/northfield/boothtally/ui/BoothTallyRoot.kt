@@ -25,6 +25,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.listSaver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.ExperimentalComposeUiApi
@@ -34,11 +35,11 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.northfield.boothtally.R
 import com.northfield.boothtally.data.export.SeasonPdfExporter
-import com.northfield.boothtally.domain.MakerSku
-import com.northfield.boothtally.domain.MarketEvent
+import com.northfield.boothtally.domain.CsvSanitizer
 import com.northfield.boothtally.ui.components.CompactMarketTopBar
 import com.northfield.boothtally.ui.components.LiveBreakevenRibbon
 import com.northfield.boothtally.ui.modals.CustomSaleDialog
@@ -62,12 +63,54 @@ private data class ModalControllerState(
     val showPaywall: Boolean = false,
     val showCustomSaleDialog: Boolean = false,
     val showSwitchFairDialog: Boolean = false,
-    val editingSku: MakerSku? = null,
+    val editingSkuId: String? = null,
     val showAddSkuSheet: Boolean = false,
-    val editingFair: MarketEvent? = null,
+    val editingFairId: String? = null,
     val showNewFairSheet: Boolean = false,
-    val skuPendingDelete: MakerSku? = null,
+    val skuPendingDeleteId: String? = null,
 )
+
+private val ModalStateSaver = listSaver<ModalControllerState, Any?>(
+    save = { state ->
+        listOf(
+            state.showPaywall,
+            state.showCustomSaleDialog,
+            state.showSwitchFairDialog,
+            state.editingSkuId,
+            state.showAddSkuSheet,
+            state.editingFairId,
+            state.showNewFairSheet,
+            state.skuPendingDeleteId,
+        )
+    },
+    restore = { list ->
+        ModalControllerState(
+            showPaywall = list[0] as Boolean,
+            showCustomSaleDialog = list[1] as Boolean,
+            showSwitchFairDialog = list[2] as Boolean,
+            editingSkuId = list[3] as String?,
+            showAddSkuSheet = list[4] as Boolean,
+            editingFairId = list[5] as String?,
+            showNewFairSheet = list[6] as Boolean,
+            skuPendingDeleteId = list[7] as String?,
+        )
+    },
+)
+
+private fun readBytesWithLimit(
+    inputStream: java.io.InputStream,
+    maxBytes: Int,
+): ByteArray {
+    val buffer = ByteArray(8192)
+    val out = java.io.ByteArrayOutputStream()
+    while (out.size() < maxBytes) {
+        val toRead = minOf(buffer.size, maxBytes - out.size())
+        val read = inputStream.read(buffer, 0, toRead)
+        if (read == -1) break
+        out.write(buffer, 0, read)
+    }
+    return out.toByteArray()
+}
 
 @OptIn(ExperimentalComposeUiApi::class)
 @Composable
@@ -82,9 +125,11 @@ fun BoothTallyRoot(
     val snackbarHostState = remember { SnackbarHostState() }
 
     var selectedTab by rememberSaveable { mutableStateOf(initialTab) }
-    var modals by remember { mutableStateOf(ModalControllerState()) }
-    var selectedPhotoUri by remember { mutableStateOf<Uri?>(null) }
-    var pendingJsonBackup by remember { mutableStateOf<String?>(null) }
+    var modals by rememberSaveable(stateSaver = ModalStateSaver) {
+        mutableStateOf(ModalControllerState())
+    }
+    var selectedPhotoUri by rememberSaveable { mutableStateOf<Uri?>(null) }
+    var pendingJsonBackup by rememberSaveable { mutableStateOf<String?>(null) }
 
     val photoPicker = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
         if (uri != null) selectedPhotoUri = uri
@@ -103,7 +148,9 @@ fun BoothTallyRoot(
     val jsonImportLauncher = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) {
             runCatching {
-                context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
+                context.contentResolver.openInputStream(uri)?.use {
+                    readBytesWithLimit(it, CsvSanitizer.MAX_IMPORT_BYTES + 1)
+                }
             }.getOrNull()?.let(viewModel::importBackupBytes)
         }
     }
@@ -213,28 +260,52 @@ private fun BoothBottomBar(
             selected = selectedTab == BoothTab.TAP_PAD,
             onClick = { onSelectTab(BoothTab.TAP_PAD) },
             icon = { Icon(Icons.Rounded.GridView, contentDescription = null) },
-            label = { Text(stringResource(R.string.nav_tap_pad), maxLines = 1) },
+            label = {
+                Text(
+                    stringResource(R.string.nav_tap_pad),
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            },
             modifier = Modifier.testTag("nav_tap_pad"),
         )
         NavigationBarItem(
             selected = selectedTab == BoothTab.BREAKEVEN,
             onClick = { onSelectTab(BoothTab.BREAKEVEN) },
             icon = { Icon(Icons.AutoMirrored.Rounded.TrendingUp, contentDescription = null) },
-            label = { Text(stringResource(R.string.nav_breakeven), maxLines = 1) },
+            label = {
+                Text(
+                    stringResource(R.string.nav_breakeven),
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            },
             modifier = Modifier.testTag("nav_breakeven"),
         )
         NavigationBarItem(
             selected = selectedTab == BoothTab.STOCK_FAIR,
             onClick = { onSelectTab(BoothTab.STOCK_FAIR) },
             icon = { Icon(Icons.Rounded.Inventory2, contentDescription = null) },
-            label = { Text(stringResource(R.string.nav_stock_fair), maxLines = 1) },
+            label = {
+                Text(
+                    stringResource(R.string.nav_stock_fair),
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            },
             modifier = Modifier.testTag("nav_stock_fair"),
         )
         NavigationBarItem(
             selected = selectedTab == BoothTab.SETTINGS,
             onClick = { onSelectTab(BoothTab.SETTINGS) },
             icon = { Icon(Icons.Rounded.Settings, contentDescription = null) },
-            label = { Text(stringResource(R.string.nav_settings), maxLines = 1) },
+            label = {
+                Text(
+                    stringResource(R.string.nav_settings),
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            },
             modifier = Modifier.testTag("nav_settings"),
         )
     }
@@ -284,13 +355,16 @@ private fun BoothTabContent(
             isAdvisorLoading = state.isAdvisorLoading,
             selectedBoothPhotoUri = selectedPhotoUri,
             actions = StockAndFairActions(
-                onEditFair = { onUpdateModals { it.copy(editingFair = state.activeEvent) } },
+                onEditFair = {
+                    val activeId = state.activeEvent?.id
+                    onUpdateModals { it.copy(editingFairId = activeId) }
+                },
                 onNewFair = { onUpdateModals { it.copy(showNewFairSheet = true) } },
                 onSwitchFair = { onUpdateModals { it.copy(showSwitchFairDialog = true) } },
                 onAddSku = { onUpdateModals { it.copy(showAddSkuSheet = true) } },
-                onEditSku = { sku -> onUpdateModals { it.copy(editingSku = sku) } },
+                onEditSku = { sku -> onUpdateModals { it.copy(editingSkuId = sku.id) } },
                 onRestockSku = { viewModel.restockSku(it.id, 5) },
-                onRequestDeleteSku = { sku -> onUpdateModals { it.copy(skuPendingDelete = sku) } },
+                onRequestDeleteSku = { sku -> onUpdateModals { it.copy(skuPendingDeleteId = sku.id) } },
                 onPickBoothPhoto = onPickPhoto,
                 onRunAiAdvisor = { viewModel.runAiRestockAdvisor(selectedPhotoUri) },
                 onOpenPaywall = { onUpdateModals { it.copy(showPaywall = true) } },
@@ -356,36 +430,38 @@ private fun BoothModalsHost(
         )
     }
     val currentEventId = state.activeEvent?.id
-    if ((modals.showAddSkuSheet || modals.editingSku != null) && currentEventId != null) {
+    val editingSku = state.activeSkus.find { it.id == modals.editingSkuId }
+    if ((modals.showAddSkuSheet || editingSku != null) && currentEventId != null) {
         SkuEditorSheet(
             eventId = currentEventId,
-            existingSku = modals.editingSku,
+            existingSku = editingSku,
             nextSortOrder = state.activeSkus.size,
             onSave = { saved ->
                 viewModel.saveSku(saved)
-                onUpdateModals { it.copy(showAddSkuSheet = false, editingSku = null) }
+                onUpdateModals { it.copy(showAddSkuSheet = false, editingSkuId = null) }
             },
-            onDismiss = { onUpdateModals { it.copy(showAddSkuSheet = false, editingSku = null) } },
+            onDismiss = { onUpdateModals { it.copy(showAddSkuSheet = false, editingSkuId = null) } },
         )
     }
-    if (modals.showNewFairSheet || modals.editingFair != null) {
+    val editingFair = state.events.find { it.id == modals.editingFairId }
+    if (modals.showNewFairSheet || editingFair != null) {
         FairEditorSheet(
-            existingEvent = modals.editingFair,
+            existingEvent = editingFair,
             onSave = { saved ->
                 viewModel.saveEvent(saved, activate = true)
-                onUpdateModals { it.copy(showNewFairSheet = false, editingFair = null) }
+                onUpdateModals { it.copy(showNewFairSheet = false, editingFairId = null) }
             },
-            onDismiss = { onUpdateModals { it.copy(showNewFairSheet = false, editingFair = null) } },
+            onDismiss = { onUpdateModals { it.copy(showNewFairSheet = false, editingFairId = null) } },
         )
     }
-    modals.skuPendingDelete?.let { target ->
+    state.activeSkus.find { it.id == modals.skuPendingDeleteId }?.let { target ->
         DeleteSkuDialog(
             sku = target,
             onConfirm = {
                 viewModel.archiveSku(target.id)
-                onUpdateModals { it.copy(skuPendingDelete = null) }
+                onUpdateModals { it.copy(skuPendingDeleteId = null) }
             },
-            onDismiss = { onUpdateModals { it.copy(skuPendingDelete = null) } },
+            onDismiss = { onUpdateModals { it.copy(skuPendingDeleteId = null) } },
         )
     }
 }

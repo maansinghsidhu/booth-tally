@@ -41,6 +41,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.northfield.boothtally.R
 import com.northfield.boothtally.domain.AppTier
@@ -345,7 +346,7 @@ private fun InventorySkuCard(
             Spacer(modifier = Modifier.height(6.dp))
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text(
@@ -353,6 +354,9 @@ private fun InventorySkuCard(
                         "COGS ${MarketPnlEngine.formatCurrency(sku.cogsCents)}",
                     style = BoothMonoSmallStyle,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f),
                 )
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     TextButton(onClick = onRestock, modifier = Modifier.heightIn(min = 48.dp)) {

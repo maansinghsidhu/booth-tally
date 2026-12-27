@@ -347,10 +347,17 @@ class BoothTallyViewModel @JvmOverloads constructor(
         viewModelScope.launch {
             when (val res = CsvSanitizer.validateImportPayload(rawBytes)) {
                 is ImportValidationResult.Valid -> {
-                    repository.importBackupSnapshot(res.snapshot)
-                    transientState.value = transientState.value.copy(
-                        exportMessage = "${res.snapshot.events.size} fair(s) imported",
-                    )
+                    runCatching {
+                        repository.importBackupSnapshot(res.snapshot)
+                    }.onSuccess {
+                        transientState.value = transientState.value.copy(
+                            exportMessage = "${res.snapshot.events.size} fair(s) imported",
+                        )
+                    }.onFailure { err ->
+                        transientState.value = transientState.value.copy(
+                            errorMessage = err.message ?: "Import failed",
+                        )
+                    }
                 }
                 is ImportValidationResult.Invalid -> {
                     transientState.value = transientState.value.copy(errorMessage = res.reason)

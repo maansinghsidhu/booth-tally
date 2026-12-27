@@ -1,0 +1,1 @@
+Prima versione 1.0.0: Tastierino SKU offline, termometro pareggio Canvas, divisione contanti/carte, export CSV, widget Jetpack Glance e BoothTally Pro con consulente Gemini 2.5 Flash, PDF stagionale e sync cloud opzionale.

@@ -1,0 +1,20 @@
+Ketuk setiap penjualan secara offline. Saksikan biaya booth impas secara langsung.
+
+BoothTally dibuat khusus untuk pembuat kerajinan, pembuat keramik, pembuat lilin, seniman, dan vendor pasar petani yang membutuhkan penghitung yang mudah dibaca di bawah sinar matahari dan bekerja di area tanpa sinyal tanpa dinding login atau iklan.
+
+FITUR UTAMA (TINGKAT GRATIS 100% OFFLINE)
+• Papan Grid Haptic Satu Jempol: Ketuk ubin SKU kontras tinggi dengan konfirmasi haptic instan, hitung mundur stok atomik, dan Urungkan 1 ketukan.
+• Termometer Impas Biaya Booth Langsung: Saksikan biaya booth, biaya perjalanan, dan HPP barang lunas secara real time ke Zona Laba Bersih.
+• Pembagian Tunai, Kartu & Venmo/QR: Melacak biaya pemrosesan kartu secara otomatis sambil menjaga ketukan tunai dan QR bebas biaya.
+• Peringatan Stok Menipis di Meja: Temukan barang yang hampir habis sebelum tampilan booth Anda terlihat kosong.
+• Ekspor Buku Besar Akhir Hari: Bagikan spreadsheet CSV yang aman atau ringkasan pasar teks biasa langsung dari booth Anda.
+• Widget Layar Beranda & Pintasan Aplikasi: Periksa Penjualan Kotor langsung dan sisa impas tanpa membuka menu penuh.
+
+BOOTH-TALLY PRO (PENINGKATAN OPSIONAL)
+• Penasihat Restock & Harga Gemini 2.5 Flash: Menganalisis kecepatan penjualan (unit/jam) dan foto meja booth opsional untuk menyarankan prioritas restock dan dorongan bundel.
+• Sinkronisasi Stan Multi-Perangkat: Cadangan cloud Masuk dengan Google opsional agar ponsel pembantu tetap disinkronkan.
+• PDF Laba Rugi Musim & Pajak Penjualan: Siap akuntan untuk profitabilitas multi-pameran dan rincian perkiraan pajak penjualan.
+• Pameran Musim Tak Terbatas & Matriks Varian: Lacak ukuran, warna, dan margin grosir vs eceran di seluruh musim pasar Anda.
+
+JANJI PRIVASI
+Tanpa iklan, tanpa pelacak, tanpa pendaftaran paksa, dan tanpa izin runtime yang sensitif.

@@ -1,0 +1,1 @@
+Versión inicial 1.0.0: Panel táctil de SKU offline con una mano, termómetro de equilibrio en vivo en Canvas, desglose de pagos en efectivo/tarjeta/Venmo, exportación CSV y de texto, widget de Glance de Jetpack y BoothTally Pro con asesor Gemini 2.5 Flash, PDF de temporada y sincronización cloud opcional.

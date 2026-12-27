@@ -1,0 +1,1 @@
+Rilis awal 1.0.0: Papan ketuk SKU satu jempol offline, termometer impas biaya booth Canvas Compose langsung, pembagian Tunai/Kartu/Venmo, ekspor penyelesaian CSV & teks, widget Jetpack Glance, dan BoothTally Pro dengan penasihat restock Gemini 2.5 Flash, PDF Musim, dan sinkronisasi cloud opsional.

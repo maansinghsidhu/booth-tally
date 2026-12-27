@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">BoothTally Live-Zähler</string>
+    <string name="widget_description">Zeigt Bruttoumsatz und Stand-Break-even direkt auf dem Startbildschirm.</string>
+    <string name="widget_tap_to_open">Antippen, um Verkäufe zu erfassen</string>
+    <string name="widget_gross_label">Brutto</string>
+    <string name="widget_to_breakeven">Bis Break-even</string>
+    <string name="widget_net_profit">Nettogewinn</string>
+
+    <string name="shortcut_tap_pad_short">Tipp-Feld</string>
+    <string name="shortcut_tap_pad_long">Booth-Tipp-Feld öffnen</string>
+    <string name="shortcut_breakeven_short">Break-even</string>
+    <string name="shortcut_breakeven_long">Break-even-Tacho anzeigen</string>
+    <string name="shortcut_export_short">CSV-Export</string>
+    <string name="shortcut_export_long">Markt-Logbuch exportieren</string>
+
+    <string name="nav_tap_pad">Tipp-Feld</string>
+    <string name="nav_breakeven">Break-even</string>
+    <string name="nav_stock_fair">Lager &amp; Markt</string>
+    <string name="nav_settings">Einstellungen</string>
+
+    <string name="ribbon_gross_sales">Bruttoumsatz</string>
+    <string name="ribbon_to_breakeven">Bis Break-even</string>
+    <string name="ribbon_net_profit">Nettogewinn</string>
+    <string name="ribbon_fee_covered">Gebühr gedeckt</string>
+    <string name="ribbon_cogs_covered">Wareneinsatz gedeckt</string>
+    <string name="ribbon_profit_zone">Gewinnzone</string>
+
+    <string name="tender_cash">Bar</string>
+    <string name="tender_card">Karte</string>
+    <string name="tender_venmo">Venmo / QR</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">100% offline bereit</string>
+    <string name="tap_pad_undo_last">Letzten rückgängig</string>
+    <string name="tap_pad_recent_sale">Letzter Tipp: %1$s</string>
+    <string name="tap_pad_stock_left">Noch %1$d</string>
+    <string name="tap_pad_sold_out">Ausverkauft</string>
+    <string name="tap_pad_low_stock">Wenig Bestand</string>
+    <string name="tap_pad_sold_count">%1$d verkauft</string>
+    <string name="tap_pad_add_sku">SKU-Kachel hinzufügen</string>
+    <string name="tap_pad_empty_title">Keine SKU-Kacheln auf diesem Stand-Board</string>
+    <string name="tap_pad_empty_body">Füge deine handgemachten Artikel mit Verkaufspreis und Kosten hinzu, um mit einem Daumen zu tippen.</string>
+    <string name="tap_pad_quick_sale">Schnellverkauf</string>
+    <string name="tap_pad_search_hint">Stand-SKUs filtern</string>
+
+    <string name="gauge_title">Standgebühr-Break-even-Thermometer</string>
+    <string name="gauge_zone_fee">Zone 1: Stand &amp; Reise decken</string>
+    <string name="gauge_zone_cogs">Zone 2: Artikelkosten &amp; Gebühren decken</string>
+    <string name="gauge_zone_profit">Zone 3: Netto-Standgewinn</string>
+    <string name="gauge_milestone_fee">Gebühr</string>
+    <string name="gauge_milestone_cogs">COGS</string>
+    <string name="gauge_milestone_profit">Gewinn</string>
+
+    <string name="pnl_breakdown_title">Markttag-GuV-Logbuch</string>
+    <string name="pnl_gross_sales">Bruttoumsatz (%1$d mal getippt)</string>
+    <string name="pnl_item_cogs">Artikelkosten (COGS)</string>
+    <string name="pnl_booth_fee">Standmiete</string>
+    <string name="pnl_travel_expense">Reise &amp; Unterkunft</string>
+    <string name="pnl_card_fees">Karten-Transaktionsgebühren</string>
+    <string name="pnl_net_profit">Netto-Standgewinn</string>
+    <string name="pnl_est_sales_tax">Geschätzte MwSt. (%1$s)</string>
+
+    <string name="tender_split_title">Zahlungsarten-Aufteilung</string>
+    <string name="velocity_title">SKU-Abverkaufsgeschwindigkeit</string>
+    <string name="velocity_rate">%1$s / Std.</string>
+    <string name="velocity_sell_through" formatted="false">%1$d%% verkauft</string>
+    <string name="velocity_empty">Tippe deinen ersten Verkauf, um die Live-Verkaufsgeschwindigkeit zu sehen.</string>
+
+    <string name="export_section_title">Tagesabschluss-Export</string>
+    <string name="export_csv_button">CSV-Logbuch exportieren</string>
+    <string name="export_text_button">Text-Zusammenfassung teilen</string>
+    <string name="export_pdf_button">Saison-GuV-PDF (Pro)</string>
+    <string name="export_success">Export bereit zum Teilen: %1$s</string>
+    <string name="export_error">Exportdatei konnte nicht erstellt werden. Bitte erneut versuchen.</string>
+
+    <string name="fair_section_title">Aktiver Markt</string>
+    <string name="fair_switch_button">Markt wechseln</string>
+    <string name="fair_new_button">Neuer Markt</string>
+    <string name="fair_edit_costs">Standkosten bearbeiten</string>
+    <string name="fair_booth_fee_label">Standgebühr (€)</string>
+    <string name="fair_travel_label">Reisekosten (€)</string>
+    <string name="fair_card_fee_label" formatted="false">Kartengebühr (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">Mehrwertsteuer (%)</string>
+    <string name="fair_hours_label">Öffnungszeiten</string>
+    <string name="fair_name_label">Marktname</string>
+    <string name="fair_location_label">Veranstaltungsort oder Stadt</string>
+
+    <string name="sku_catalog_title">Standbestand &amp; Varianten</string>
+    <string name="sku_name_label">Artikelname</string>
+    <string name="sku_code_label">SKU-Code</string>
+    <string name="sku_variant_label">Variante (Größe / Farbe)</string>
+    <string name="sku_price_label">Verkaufspreis (€)</string>
+    <string name="sku_cogs_label">Stückkosten COGS (€)</string>
+    <string name="sku_wholesale_label">Großhandelspreis (€)</string>
+    <string name="sku_stock_label">Bestand auf dem Tisch</string>
+    <string name="sku_low_threshold_label">Warnung bei geringem Bestand</string>
+    <string name="sku_restock_plus_five">+5 Bestand</string>
+    <string name="sku_delete_confirm_title">SKU-Kachel entfernen?</string>
+    <string name="sku_delete_confirm_body">Das Entfernen von %1$s blendet sie vom Tipp-Board aus, während vergangene Logbuchsummen erhalten bleiben.</string>
+
+    <string name="ai_advisor_title">Gemini-Bestands- &amp; Preisberater</string>
+    <string name="ai_advisor_subtitle">Analysiert Abverkaufsgeschwindigkeit und Standfoto für Nachbestellprioritäten und Preistipps.</string>
+    <string name="ai_pick_photo">Standfoto auswählen</string>
+    <string name="ai_photo_attached">Standfoto angehängt</string>
+    <string name="ai_run_analysis">Marktleistung analysieren</string>
+    <string name="ai_running">Verkaufsgeschwindigkeit wird analysiert…</string>
+    <string name="ai_pro_badge">PRO</string>
+    <string name="ai_offline_mode_note">Offline-Beratung auch ohne Mobilfunkempfang verfügbar.</string>
+
+    <string name="pro_banner_title">BoothTally Pro freischalten</string>
+    <string name="pro_banner_subtitle">Gemini-Foto- &amp; Bestandsberater, Multi-Geräte-Sync, Saison-GuV-PDF &amp; unbegrenzte Märkte.</string>
+    <string name="pro_status_active">Pro aktiv</string>
+    <string name="pro_status_free">Kostenlose Offline-Stufe</string>
+    <string name="pro_upgrade_cta">Auf Pro upgraden</string>
+    <string name="pro_restore_purchases">Käufe wiederherstellen</string>
+    <string name="pro_plan_monthly">Monatsabo</string>
+    <string name="pro_plan_yearly">Jahresabo — Bestes Angebot</string>
+    <string name="pro_plan_lifetime">Unbegrenzte Lizenz</string>
+    <string name="pro_price_monthly_default">3,99 € / Monat</string>
+    <string name="pro_price_yearly_default">24,99 € / Jahr</string>
+    <string name="pro_price_lifetime_default">49,99 € einmalig</string>
+    <string name="pro_pending_notice">Kauf wartet auf Bestätigung durch Google Play.</string>
+    <string name="pro_feature_ai">Gemini 2.5 Flash Standfoto- &amp; Bestandsberater</string>
+    <string name="pro_feature_sync">Cloud-Sync für mehrere Standhelfer-Geräte</string>
+    <string name="pro_feature_pdf">Steuerberater-fertige Saison-GuV &amp; MwSt.-PDF</string>
+    <string name="pro_feature_variants">Unbegrenzte Märkte &amp; Großhandelsspannen</string>
+
+    <string name="settings_appearance_title">Darstellung &amp; Barrierefreiheit</string>
+    <string name="settings_dynamic_color">Material You Dynamic Color verwenden</string>
+    <string name="settings_dynamic_color_desc">Ersetzt die Standard-Palette (Artisan Kraft &amp; Terracotta) ab Android 12.</string>
+    <string name="settings_sync_title">Optionales Cloud-Backup &amp; Stand-Sync</string>
+    <string name="settings_sync_desc" formatted="false">Funktioniert 100% offline ohne Konto. Mit Google anmelden, um Pro-Bestand über Hilfstelefone zu synchronisieren.</string>
+    <string name="settings_sign_in_google">Mit Google anmelden</string>
+    <string name="settings_sign_out">Abmelden</string>
+    <string name="settings_sync_now">Jetzt synchronisieren</string>
+    <string name="settings_signed_in_as">Angemeldet als %1$s</string>
+    <string name="settings_sync_offline_fallback">Cloud-Sync offline oder in Vorschauversion nicht verfügbar.</string>
+    <string name="settings_backup_title">Lokales Backup &amp; Import</string>
+    <string name="settings_export_json">JSON-Backup exportieren</string>
+    <string name="settings_import_json">JSON-Backup importieren</string>
+    <string name="settings_privacy_policy">Datenschutzbestimmungen</string>
+    <string name="settings_debug_pro_title">Pro-Vorschau testen / Debug</string>
+    <string name="settings_debug_pro_desc">Pro-Funktionen lokal für QA-Verifizierung vor dem Google Play-Kauf testen.</string>
+
+    <string name="action_save">Speichern</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_close">Schließen</string>
+    <string name="action_retry">Wiederholen</string>
+    <string name="error_invalid_amount">Bitte eine gültige positive Zahl eingeben.</string>
+    <string name="error_required_field">Dieses Feld ist erforderlich.</string>
+    <string name="season_summary_title">Saison-Zusammenfassung (Pro)</string>
+</resources>

@@ -1,0 +1,20 @@
+Tippe jeden Verkauf offline ab. Erreiche deine Standgebühren im Live-Ticker.
+
+BoothTally wurde speziell für Kunsthandwerker, Töpfer, Kerzenzieher, Künstler und Wochenmarkt-Händler entwickelt, die eine schnelle, bei Sonnenlicht ablesbare Kasse benötigen, die in Funklöchern ohne Anmeldezwang oder Werbung funktioniert.
+
+HAUPTMERKMALE (100% OFFLINE KOSTENLOS)
+• Ein-Daumen-Haptik-Gitter: Tippe kontrastreiche SKU-Kacheln mit sofortiger haptischer Bestätigung, atomarem Lager-Countdown und 1-Tipp-Widerruf.
+• Live-Standgebühren-Break-even-Thermometer: Verfolge in Echtzeit, wie Standgebühr, Reisekosten und COGS in die Nettogewinnzone übergehen.
+• Bar-, Karten- &amp; QR-Aufteilung: Automatische Erfassung von Kartengebühren, während Bar- und QR-Tipps gebührenfrei bleiben.
+• Bestands-Warnungen: Erkenne niedrige Bestände frühzeitig.
+• Tagesabschluss-Export: Teile fehlerfreie CSV-Tabellen direkt vom Stand aus.
+• Startbildschirm-Widget &amp; App-Verknüpfungen: Prüfe Bruttoumsätze sofort.
+
+BOOTH-TALLY PRO (OPTIONALES UPGRADE)
+• Gemini 2.5 Flash Berater: Analysiert Verkaufsgeschwindigkeit und Standfotos für Nachbestellungen.
+• Multi-Geräte-Sync: Optionaler Google-Login für Helfer-Handys.
+• Saison-GuV &amp; MwSt.-PDF: Steuerberater-fertige Auswertung.
+• Unbegrenzte Märkte &amp; Varianten.
+
+DATENSCHUTZ
+Null Werbung, Null Tracker, Null Zwangsanzeigen.

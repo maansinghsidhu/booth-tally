@@ -1,0 +1,1 @@
+Initial 1.0.0 release: Offline one-thumb SKU tap pad, live Compose Canvas booth-fee breakeven thermometer, Cash/Card/Venmo split, CSV & text settlement export, Jetpack Glance widget, and BoothTally Pro with Gemini 2.5 Flash restock advisor, Season PDF, and optional cloud sync.

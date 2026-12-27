@@ -1,0 +1,20 @@
+Tap every sale offline. Watch your booth fees break even live.
+
+BoothTally is built for craft-fair makers, ceramicists, candlemakers, artists, and farmers market vendors who need a fast, sunlight-readable counter that works in dead fairground cell zones without login walls or ads.
+
+KEY FEATURES (100% OFFLINE FREE TIER)
+• One-Thumb Haptic Grid Pad: Tap high-contrast SKU tiles with instant haptic confirmation, atomic stock countdown, and 1-tap Undo.
+• Live Booth-Fee Breakeven Thermometer: Watch your booth fee, travel expenses, and item COGS clear in real time into the Net Profit Zone.
+• Cash, Card & Venmo/QR Split: Automatically tracks card processing fees while keeping cash and QR taps fee-free.
+• Low-Stock Table Alerts: Spot items running low before your booth display looks empty.
+• End-of-Day Ledger Export: Share formula-safe CSV spreadsheets or plain-text market summaries right from your booth.
+• Home-Screen Glance Widget & App Shortcuts: Check live Gross Sales and remaining breakeven without opening full menus.
+
+BOOTH-TALLY PRO (OPTIONAL UPGRADE)
+• Gemini 2.5 Flash Restock & Pricing Advisor: Analyzes sell-through velocity (units/hr) and an optional booth-table photo to suggest restock priorities and bundle nudges.
+• Multi-Device Stall Sync: Optional Google Sign-In cloud backup so helper phones stay in sync.
+• Season P&L & Sales Tax PDF: Accountant-ready multi-fair profitability and estimated sales tax breakdown.
+• Unlimited Season Fairs & Variant Matrix: Track sizes, colorways, and wholesale-vs-retail margins across your entire market season.
+
+PRIVACY PROMISE
+Zero ads, zero trackers, zero forced sign-up, and zero sensitive runtime permissions.

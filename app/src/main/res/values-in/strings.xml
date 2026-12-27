@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">BoothTally Penghitung Langsung</string>
+    <string name="widget_description">Menampilkan penjualan kotor langsung dan kemajuan balik modal dari layar beranda Anda.</string>
+    <string name="widget_tap_to_open">Ketuk untuk mencatat penjualan</string>
+    <string name="widget_gross_label">Kotor</string>
+    <string name="widget_to_breakeven">Menuju Impas</string>
+    <string name="widget_net_profit">Laba Bersih</string>
+
+    <string name="shortcut_tap_pad_short">Papan Ketuk</string>
+    <string name="shortcut_tap_pad_long">Buka Papan Ketuk Booth</string>
+    <string name="shortcut_breakeven_short">Impas</string>
+    <string name="shortcut_breakeven_long">Lihat Pengukur Impas</string>
+    <string name="shortcut_export_short">Ekspor CSV</string>
+    <string name="shortcut_export_long">Ekspor Buku Besar Pasar</string>
+
+    <string name="nav_tap_pad">Papan Ketuk</string>
+    <string name="nav_breakeven">Impas</string>
+    <string name="nav_stock_fair">Stok &amp; Pameran</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <string name="ribbon_gross_sales">Penjualan Kotor</string>
+    <string name="ribbon_to_breakeven">Menuju Impas</string>
+    <string name="ribbon_net_profit">Laba Bersih</string>
+    <string name="ribbon_fee_covered">Biaya Tertutup</string>
+    <string name="ribbon_cogs_covered">HPP Tertutup</string>
+    <string name="ribbon_profit_zone">Zona Laba</string>
+
+    <string name="tender_cash">Tunai</string>
+    <string name="tender_card">Kartu</string>
+    <string name="tender_venmo">Venmo / QR</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">100% Siap Offline</string>
+    <string name="tap_pad_undo_last">Urungkan Terakhir</string>
+    <string name="tap_pad_recent_sale">Ketukan terakhir: %1$s</string>
+    <string name="tap_pad_stock_left">sisa %1$d</string>
+    <string name="tap_pad_sold_out">Habis</string>
+    <string name="tap_pad_low_stock">Stok Menipis</string>
+    <string name="tap_pad_sold_count">terjual %1$d</string>
+    <string name="tap_pad_add_sku">Tambah Ubin SKU</string>
+    <string name="tap_pad_empty_title">Tidak ada ubin SKU di papan booth ini</string>
+    <string name="tap_pad_empty_body">Tambahkan barang buatan tangan Anda dengan harga eceran dan biaya untuk mulai mengetuk dengan satu jempol.</string>
+    <string name="tap_pad_quick_sale">Penjualan Kustom</string>
+    <string name="tap_pad_search_hint">Filter SKU booth</string>
+
+    <string name="gauge_title">Termometer Impas Biaya Booth</string>
+    <string name="gauge_zone_fee">Zona 1: Menutup Biaya Booth &amp; Perjalanan</string>
+    <string name="gauge_zone_cogs">Zona 2: Menutup Biaya Barang &amp; Biaya Lain</string>
+    <string name="gauge_zone_profit">Zona 3: Laba Bersih Booth</string>
+    <string name="gauge_milestone_fee">Biaya</string>
+    <string name="gauge_milestone_cogs">HPP</string>
+    <string name="gauge_milestone_profit">Laba</string>
+
+    <string name="pnl_breakdown_title">Buku Besar Laba Rugi Hari Pasar</string>
+    <string name="pnl_gross_sales">Penjualan Kotor (%1$d ketukan)</string>
+    <string name="pnl_item_cogs">Biaya Barang (HPP)</string>
+    <string name="pnl_booth_fee">Biaya Ruang Booth</string>
+    <string name="pnl_travel_expense">Perjalanan &amp; Akomodasi</string>
+    <string name="pnl_card_fees">Biaya Pemrosesan Kartu</string>
+    <string name="pnl_net_profit">Laba Bersih Booth</string>
+    <string name="pnl_est_sales_tax">Perkiraan Pajak Penjualan (%1$s)</string>
+
+    <string name="tender_split_title">Rincian Pembayaran</string>
+    <string name="velocity_title">Kecepatan Penjualan SKU</string>
+    <string name="velocity_rate">%1$s / jam</string>
+    <string name="velocity_sell_through" formatted="false">%1$d%% terjual</string>
+    <string name="velocity_empty">Ketuk penjualan pertama Anda untuk melihat kecepatan langsung per jam.</string>
+
+    <string name="export_section_title">Ekspor Penyelesaian Akhir Hari</string>
+    <string name="export_csv_button">Ekspor Buku Besar CSV</string>
+    <string name="export_text_button">Bagikan Ringkasan Teks</string>
+    <string name="export_pdf_button">PDF Laba Rugi Musim (Pro)</string>
+    <string name="export_success">Ekspor siap dibagikan: %1$s</string>
+    <string name="export_error">Gagal membuat file ekspor. Silakan coba lagi.</string>
+
+    <string name="fair_section_title">Pameran Pasar Aktif</string>
+    <string name="fair_switch_button">Ganti Pameran</string>
+    <string name="fair_new_button">Pameran Baru</string>
+    <string name="fair_edit_costs">Edit Biaya Booth</string>
+    <string name="fair_booth_fee_label">Biaya Booth ($)</string>
+    <string name="fair_travel_label">Biaya Perjalanan ($)</string>
+    <string name="fair_card_fee_label" formatted="false">Biaya Kartu (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">Pajak Penjualan (%)</string>
+    <string name="fair_hours_label">Jam Booth Buka</string>
+    <string name="fair_name_label">Nama Pameran Pasar</string>
+    <string name="fair_location_label">Lokasi atau Kota</string>
+
+    <string name="sku_catalog_title">Inventaris Booth &amp; Varian</string>
+    <string name="sku_name_label">Nama Barang</string>
+    <string name="sku_code_label">Kode SKU</string>
+    <string name="sku_variant_label">Varian (Ukuran / Warna)</string>
+    <string name="sku_price_label">Harga Eceran ($)</string>
+    <string name="sku_cogs_label">Biaya Satuan HPP ($)</string>
+    <string name="sku_wholesale_label">Harga Grosir ($)</string>
+    <string name="sku_stock_label">Stok di Meja</string>
+    <string name="sku_low_threshold_label">Peringatan Stok Menipis</string>
+    <string name="sku_restock_plus_five">+5 Stok</string>
+    <string name="sku_delete_confirm_title">Hapus Ubin SKU?</string>
+    <string name="sku_delete_confirm_body">Menghapus %1$s menyembunyikannya dari papan ketuk sementara total buku besar sebelumnya tetap utuh.</string>
+
+    <string name="ai_advisor_title">Penasihat Stok &amp; Harga Gemini</string>
+    <string name="ai_advisor_subtitle">Menganalisis kecepatan SKU dan foto tata letak booth untuk prioritas restock dan saran harga bundel.</string>
+    <string name="ai_pick_photo">Pilih Foto Booth</string>
+    <string name="ai_photo_attached">Foto booth dilampirkan</string>
+    <string name="ai_run_analysis">Analisis Performa Pasar</string>
+    <string name="ai_running">Menganalisis kecepatan booth…</string>
+    <string name="ai_pro_badge">PRO</string>
+    <string name="ai_offline_mode_note">Saran deterministik offline siap tanpa sinyal seluler.</string>
+
+    <string name="pro_banner_title">Buka BoothTally Pro</string>
+    <string name="pro_banner_subtitle">Penasihat foto &amp; restock Gemini, sinkronisasi stan multi-perangkat, PDF Laba Rugi Musim &amp; pameran tak terbatas.</string>
+    <string name="pro_status_active">Pro Aktif</string>
+    <string name="pro_status_free">Tingkat Gratis Offline</string>
+    <string name="pro_upgrade_cta">Tingkatkan ke Pro</string>
+    <string name="pro_restore_purchases">Pulihkan Pembelian</string>
+    <string name="pro_plan_monthly">Paket Bulanan</string>
+    <string name="pro_plan_yearly">Paket Tahunan — Nilai Terbaik</string>
+    <string name="pro_plan_lifetime">Buka Kunci Selamanya</string>
+    <string name="pro_price_monthly_default">$3.99 / bulan</string>
+    <string name="pro_price_yearly_default">$24.99 / tahun</string>
+    <string name="pro_price_lifetime_default">$49.99 sekali bayar</string>
+    <string name="pro_pending_notice">Pembelian tertunda konfirmasi di Google Play.</string>
+    <string name="pro_feature_ai">Penasihat foto &amp; restock Gemini 2.5 Flash</string>
+    <string name="pro_feature_sync">Sinkronisasi cloud Google pembantu stan multi-perangkat</string>
+    <string name="pro_feature_pdf">PDF Laba Rugi Musim &amp; Pajak Penjualan siap akuntan</string>
+    <string name="pro_feature_variants">Pameran musim tak terbatas &amp; margin grosir</string>
+
+    <string name="settings_appearance_title">Tampilan &amp; Aksesibilitas</string>
+    <string name="settings_dynamic_color">Gunakan Warna Dinamis Material You</string>
+    <string name="settings_dynamic_color_desc">Mengabaikan palet Artisan &amp; Terracotta default pada Android 12+.</string>
+    <string name="settings_sync_title">Cadangan Cloud &amp; Sinkronisasi Stan Opsional</string>
+    <string name="settings_sync_desc" formatted="false">Bekerja 100% offline tanpa akun. Masuk dengan Google untuk menyinkronkan inventaris Pro antar ponsel pembantu.</string>
+    <string name="settings_sign_in_google">Masuk dengan Google</string>
+    <string name="settings_sign_out">Keluar</string>
+    <string name="settings_sync_now">Sinkronkan Sekarang</string>
+    <string name="settings_signed_in_as">Masuk sebagai %1$s</string>
+    <string name="settings_sync_offline_fallback">Sinkronisasi cloud tidak tersedia secara offline atau di build pratinjau.</string>
+    <string name="settings_backup_title">Cadangan &amp; Impor Lokal</string>
+    <string name="settings_export_json">Ekspor Cadangan JSON</string>
+    <string name="settings_import_json">Impor Cadangan JSON</string>
+    <string name="settings_privacy_policy">Kebijakan Privasi</string>
+    <string name="settings_debug_pro_title">Debug / Uji Pratinjau Pro</string>
+    <string name="settings_debug_pro_desc">Pratinjau fitur Pro secara lokal untuk verifikasi QA sebelum pembelian Penagihan Google Play.</string>
+
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="error_invalid_amount">Masukkan angka valid yang tidak negatif.</string>
+    <string name="error_required_field">Kolom ini wajib diisi.</string>
+    <string name="season_summary_title">Ringkasan Musim Multi-Pameran (Pro)</string>
+</resources>

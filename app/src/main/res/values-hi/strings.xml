@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BoothTally</string>
+    <string name="widget_label">बूथ टैली लाइव काउंटर</string>
+    <string name="widget_description">आपकी होम स्क्रीन से सीधे सकल बिक्री और बूथ ब्रेकइवन प्रगति दिखाता है।</string>
+    <string name="widget_tap_to_open">बूथ बिक्री लॉग करने के लिए टैप करें</string>
+    <string name="widget_gross_label">सकल</string>
+    <string name="widget_to_breakeven">ब्रेकइवन तक</string>
+    <string name="widget_net_profit">शुद्ध लाभ</string>
+
+    <string name="shortcut_tap_pad_short">टैप पैड</string>
+    <string name="shortcut_tap_pad_long">बूथ टैप पैड खोलें</string>
+    <string name="shortcut_breakeven_short">ब्रेकइवन</string>
+    <string name="shortcut_breakeven_long">ब्रेकइवन गेज देखें</string>
+    <string name="shortcut_export_short">सीएसवी निर्यात</string>
+    <string name="shortcut_export_long">मार्केट लेजर निर्यात करें</string>
+
+    <string name="nav_tap_pad">टैप पैड</string>
+    <string name="nav_breakeven">ब्रेकइवन</string>
+    <string name="nav_stock_fair">स्टॉक और मेला</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <string name="ribbon_gross_sales">सकल बिक्री</string>
+    <string name="ribbon_to_breakeven">ब्रेकइवन तक</string>
+    <string name="ribbon_net_profit">शुद्ध लाभ</string>
+    <string name="ribbon_fee_covered">शुल्क कवर</string>
+    <string name="ribbon_cogs_covered">COGS कवर</string>
+    <string name="ribbon_profit_zone">लाभ क्षेत्र</string>
+
+    <string name="tender_cash">नकद</string>
+    <string name="tender_card">कार्ड</string>
+    <string name="tender_venmo">वेनमो / क्यूआर</string>
+
+    <string name="tap_pad_offline_badge" formatted="false">100% ऑफ़लाइन तैयार</string>
+    <string name="tap_pad_undo_last">अंतिम पूर्ववत् करें</string>
+    <string name="tap_pad_recent_sale">अंतिम टैप: %1$s</string>
+    <string name="tap_pad_stock_left">%1$d शेष</string>
+    <string name="tap_pad_sold_out">बिक्री समाप्त</string>
+    <string name="tap_pad_low_stock">कम स्टॉक</string>
+    <string name="tap_pad_sold_count">%1$d बिके</string>
+    <string name="tap_pad_add_sku">एसकेयू टाइल जोड़ें</string>
+    <string name="tap_pad_empty_title">इस बूथ बोर्ड पर कोई एसकेयू टाइल नहीं है</string>
+    <string name="tap_pad_empty_body">एक अंगूठे से बूथ टैपिंग शुरू करने के लिए अपनी हस्तनिर्मित वस्तुएं खुदरा मूल्य और लागत के साथ जोड़ें।</string>
+    <string name="tap_pad_quick_sale">कस्टम बिक्री</string>
+    <string name="tap_pad_search_hint">बूथ एसकेयू फ़िल्टर करें</string>
+
+    <string name="gauge_title">बूथ-शुल्क ब्रेकइवन थर्मोमीटर</string>
+    <string name="gauge_zone_fee">जोन 1: बूथ और यात्रा कवर करना</string>
+    <string name="gauge_zone_cogs">जोन 2: वस्तु लागत और शुल्क कवर करना</string>
+    <string name="gauge_zone_profit">जोन 3: शुद्ध बूथ लाभ</string>
+    <string name="gauge_milestone_fee">शुल्क</string>
+    <string name="gauge_milestone_cogs">COGS</string>
+    <string name="gauge_milestone_profit">लाभ</string>
+
+    <string name="pnl_breakdown_title">मार्केट-दिन पी एंड एल लेजर</string>
+    <string name="pnl_gross_sales">सकल बिक्री (%1$d टैप)</string>
+    <string name="pnl_item_cogs">वस्तु लागत (COGS)</string>
+    <string name="pnl_booth_fee">बूथ स्थान शुल्क</string>
+    <string name="pnl_travel_expense">यात्रा और आवास</string>
+    <string name="pnl_card_fees">कार्ड प्रोसेसिंग शुल्क</string>
+    <string name="pnl_net_profit">शुद्ध बूथ लाभ</string>
+    <string name="pnl_est_sales_tax">अनुमानित बिक्री कर (%1$s)</string>
+
+    <string name="tender_split_title">भुगतान प्रकार विवरण</string>
+    <string name="velocity_title">एसकेयू बिक्री वेग</string>
+    <string name="velocity_rate">%1$s / घंटा</string>
+    <string name="velocity_sell_through" formatted="false">%1$d%% बिके</string>
+    <string name="velocity_empty">लाइव प्रति-घंटा वेग देखने के लिए अपनी पहली बिक्री टैप करें।</string>
+
+    <string name="export_section_title">दिन-समाप्ति निपटान निर्यात</string>
+    <string name="export_csv_button">सीएसवी लेजर निर्यात करें</string>
+    <string name="export_text_button">सादा पाठ सारांश साझा करें</string>
+    <string name="export_pdf_button">सीजन पी एंड एल पीडीएफ (प्रो)</string>
+    <string name="export_success">साझा करने के लिए निर्यात तैयार: %1$s</string>
+    <string name="export_error">निर्यात फ़ाइल नहीं बन सकी। कृपया पुनः प्रयास करें।</string>
+
+    <string name="fair_section_title">सक्रिय मार्केट मेला</string>
+    <string name="fair_switch_button">मेला बदलें</string>
+    <string name="fair_new_button">नया मेला</string>
+    <string name="fair_edit_costs">बूथ लागत संपादित करें</string>
+    <string name="fair_booth_fee_label">बूथ शुल्क ($)</string>
+    <string name="fair_travel_label">यात्रा खर्च ($)</string>
+    <string name="fair_card_fee_label" formatted="false">कार्ड शुल्क (%)</string>
+    <string name="fair_tax_rate_label" formatted="false">बिक्री कर (%)</string>
+    <string name="fair_hours_label">बूथ खुले घंटे</string>
+    <string name="fair_name_label">मार्केट मेले का नाम</string>
+    <string name="fair_location_label">स्थान या शहर</string>
+
+    <string name="sku_catalog_title">बूथ इन्वेंट्री और वेरिएंट</string>
+    <string name="sku_name_label">वस्तु का नाम</string>
+    <string name="sku_code_label">एसकेयू कोड</string>
+    <string name="sku_variant_label">वेरिएंट (आकार / रंग)</string>
+    <string name="sku_price_label">खुदरा मूल्य ($)</string>
+    <string name="sku_cogs_label">इकाई लागत COGS ($)</string>
+    <string name="sku_wholesale_label">थोक मूल्य ($)</string>
+    <string name="sku_stock_label">मेज पर स्टॉक</string>
+    <string name="sku_low_threshold_label">कम-स्टॉक चेतावनी</string>
+    <string name="sku_restock_plus_five">+5 स्टॉक</string>
+    <string name="sku_delete_confirm_title">एसकेयू टाइल हटाएं?</string>
+    <string name="sku_delete_confirm_body">%1$s को हटाने से यह टैप बोर्ड से छिप जाता है जबकि पिछले लेजर कुल बरकरार रहते हैं।</string>
+
+    <string name="ai_advisor_title">जेमिनी रीस्टॉक और मूल्य सलाहकार</string>
+    <string name="ai_advisor_subtitle">रीस्टॉक प्राथमिकताओं और बंडल मूल्य सुझावों के लिए एसकेयू वेग और बूथ लेआउट फोटो का विश्लेषण करता है।</string>
+    <string name="ai_pick_photo">बूथ फोटो चुनें</string>
+    <string name="ai_photo_attached">बूथ फोटो संलग्न</string>
+    <string name="ai_run_analysis">मार्केट प्रदर्शन का विश्लेषण करें</string>
+    <string name="ai_running">बूथ वेग का विश्लेषण हो रहा है…</string>
+    <string name="ai_pro_badge">प्रो</string>
+    <string name="ai_offline_mode_note">सेल सिग्नल के बिना ऑफ़लाइन deterministic सलाह तैयार है।</string>
+
+    <string name="pro_banner_title">BoothTally प्रो अनलॉक करें</string>
+    <string name="pro_banner_subtitle">जेमिनी फोटो और रीस्टॉक सलाहकार, मल्टी-डिवाइस स्टॉल सिंक, सीजन पी एंड एल पीडीएफ और असीमित मेले।</string>
+    <string name="pro_status_active">प्रो सक्रिय</string>
+    <string name="pro_status_free">मुफ्त ऑफ़लाइन टियर</string>
+    <string name="pro_upgrade_cta">प्रो में अपग्रेड करें</string>
+    <string name="pro_restore_purchases">खरीदारी पुनर्स्थापित करें</string>
+    <string name="pro_plan_monthly">मासिक योजना</string>
+    <string name="pro_plan_yearly">वार्षिक योजना — सर्वोत्तम मूल्य</string>
+    <string name="pro_plan_lifetime">आजीवन अनलॉक</string>
+    <string name="pro_price_monthly_default">$3.99 / माह</string>
+    <string name="pro_price_yearly_default">$24.99 / वर्ष</string>
+    <string name="pro_price_lifetime_default">$49.99 एक बार</string>
+    <string name="pro_pending_notice">Google Play में खरीदारी की पुष्टि लंबित है।</string>
+    <string name="pro_feature_ai">जेमिनी 2.5 फ्लैश बूथ फोटो और रीस्टॉक सलाहकार</string>
+    <string name="pro_feature_sync">मल्टी-डिवाइस स्टॉल-हेल्पर Google क्लाउड सिंक</string>
+    <string name="pro_feature_pdf">अकाउंटेंट-तैयार सीजन पी एंड एल और बिक्री कर पीडीएफ</string>
+    <string name="pro_feature_variants">असीमित सीजन मेले और थोक मार्जिन</string>
+
+    <string name="settings_appearance_title">प्रकटन और पहुंच</string>
+    <string name="settings_dynamic_color">मटेरियल यू डायनेमिक कलर का उपयोग करें</string>
+    <string name="settings_dynamic_color_desc">Android 12+ पर डिफ़ॉल्ट क्राफ्ट और टेराकोटा पैलेट को ओवरराइड करता है।</string>
+    <string name="settings_sync_title">वैकल्पिक क्लाउड बैकअप और स्टॉल सिंक</string>
+    <string name="settings_sync_desc" formatted="false">खाते के बिना 100% ऑफ़लाइन काम करता है। सहायक फोन पर प्रो इन्वेंट्री सिंक करने के लिए Google से साइन इन करें।</string>
+    <string name="settings_sign_in_google">Google से साइन इन करें</string>
+    <string name="settings_sign_out">साइन आउट</string>
+    <string name="settings_sync_now">अभी सिंक करें</string>
+    <string name="settings_signed_in_as">%1$s के रूप में साइन इन हैं</string>
+    <string name="settings_sync_offline_fallback">ऑफ़लाइन या पूर्वावलोकन बिल्ड में क्लाउड सिंक उपलब्ध नहीं है।</string>
+    <string name="settings_backup_title">स्थानीय बैकअप और आयात</string>
+    <string name="settings_export_json">JSON बैकअप निर्यात करें</string>
+    <string name="settings_import_json">JSON बैकअप आयात करें</string>
+    <string name="settings_privacy_policy">गोपनीयता नीति</string>
+    <string name="settings_debug_pro_title">डिबग / परीक्षण प्रो पूर्वावलोकन</string>
+    <string name="settings_debug_pro_desc">Google Play बिलिंग खरीदारी से पहले क्यूए सत्यापन के लिए स्थानीय रूप से प्रो सुविधाओं का पूर्वावलोकन करें।</string>
+
+    <string name="action_save">सहेजें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_close">बंद करें</string>
+    <string name="action_retry">पुनः प्रयास करें</string>
+    <string name="error_invalid_amount">एक वैध गैर-ऋणात्मक संख्या दर्ज करें।</string>
+    <string name="error_required_field">यह फ़ील्ड आवश्यक है।</string>
+    <string name="season_summary_title">बहु-मेला सीजन सारांश (प्रो)</string>
+</resources>

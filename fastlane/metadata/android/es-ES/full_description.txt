@@ -1,0 +1,20 @@
+Registra cada venta sin conexión. Observa cómo tus tarifas de stand se cubren en tiempo real.
+
+BoothTally está diseñado para artesanos, ceramistas, veleros, artistas y vendedores de mercados agrícolas que necesitan un contador rápido y legible bajo el sol, que funcione sin cobertura móvil, sin muros de inicio de sesión y sin anuncios.
+
+CARACTERÍSTICAS PRINCIPALES (NIVEL GRATUITO 100% OFFLINE)
+• Cuadrícula táctil de un dedo: Toca fichas de SKU de alto contraste con confirmación háptica instantánea, conteo de stock atómico y 1 toque para deshacer.
+• Termómetro de equilibrio de stand en vivo: Observa cómo la tarifa de tu stand, los gastos de viaje y los costes de los artículos se cubren en tiempo real hacia la Zona de Beneficios.
+• Desglose en Efectivo, Tarjeta y Venmo/QR: Registra automáticamente las comisiones por tarjetas mientras mantiene las ventas en efectivo y QR sin comisiones.
+• Alertas de stock bajo en la mesa: Detecta artículos agotándose antes de que tu mesa se vea vacía.
+• Exportación de libros de fin de jornada: Comparte hojas de cálculo CSV seguras o resúmenes de mercado en texto plano directamente desde tu puesto.
+• Widget de pantalla de inicio y accesos directos: Consulta las ventas brutas y el equilibrio restante sin abrir menús completos.
+
+BOOTH-TALLY PRO (ACTUALIZACIÓN OPCIONAL)
+• Asesor de reabastecimiento y precios Gemini 2.5 Flash: Analiza la velocidad de venta (unidades/hora) y una foto opcional de la mesa para sugerir prioridades de stock y precios de paquetes.
+• Sincronización de puestos en múltiples dispositivos: Copia de seguridad en la nube opcional con Google para mantener los teléfonos de los ayudantes sincronizados.
+• PDF de P&L de temporada e impuestos: Desglose de rentabilidad multiferia e impuestos sobre ventas listo para el contable.
+• Ferias de temporada y matriz de variantes ilimitadas: Realiza un seguimiento de tallas, colores y márgenes mayoristas en toda tu temporada de mercados.
+
+PROMESA DE PRIVACIDAD
+Cero anuncios, cero rastreadores, cero registros obligatorios y cero permisos en tiempo ejecución invasivos.

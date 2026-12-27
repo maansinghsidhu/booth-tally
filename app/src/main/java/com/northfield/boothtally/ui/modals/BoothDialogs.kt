@@ -308,8 +308,11 @@ fun FairEditorSheet(
                     val hours = hoursText.trim().toDoubleOrNull()
                     when {
                         trimmedName.isEmpty() -> errorMsg = requiredError
-                        feeCents == null || travelCents == null ||
-                            cardPct == null || taxPct == null || hours == null -> {
+                        feeCents == null ||
+                            travelCents == null ||
+                            cardPct == null ||
+                            taxPct == null ||
+                            hours == null -> {
                             errorMsg = invalidAmountError
                         }
                         else -> onSave(

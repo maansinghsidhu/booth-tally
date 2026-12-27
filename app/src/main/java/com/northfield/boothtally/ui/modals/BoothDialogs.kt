@@ -79,13 +79,15 @@ fun SkuEditorSheet(
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Text(text = stringResource(R.string.tap_pad_add_sku), style = MaterialTheme.typography.titleLarge)
-            SkuFormFields(
+            SkuIdentityFields(
                 name = name,
                 onNameChange = { name = it },
                 code = code,
                 onCodeChange = { code = it },
                 variant = variant,
                 onVariantChange = { variant = it },
+            )
+            SkuNumericFields(
                 priceText = priceText,
                 onPriceChange = { priceText = it },
                 cogsText = cogsText,
@@ -138,21 +140,13 @@ fun SkuEditorSheet(
 }
 
 @Composable
-private fun SkuFormFields(
+private fun SkuIdentityFields(
     name: String,
     onNameChange: (String) -> Unit,
     code: String,
     onCodeChange: (String) -> Unit,
     variant: String,
     onVariantChange: (String) -> Unit,
-    priceText: String,
-    onPriceChange: (String) -> Unit,
-    cogsText: String,
-    onCogsChange: (String) -> Unit,
-    stockText: String,
-    onStockChange: (String) -> Unit,
-    thresholdText: String,
-    onThresholdChange: (String) -> Unit,
 ) {
     OutlinedTextField(
         value = name,
@@ -179,6 +173,19 @@ private fun SkuFormFields(
             modifier = Modifier.weight(1f),
         )
     }
+}
+
+@Composable
+private fun SkuNumericFields(
+    priceText: String,
+    onPriceChange: (String) -> Unit,
+    cogsText: String,
+    onCogsChange: (String) -> Unit,
+    stockText: String,
+    onStockChange: (String) -> Unit,
+    thresholdText: String,
+    onThresholdChange: (String) -> Unit,
+) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         OutlinedTextField(
             value = priceText,
@@ -264,7 +271,7 @@ fun FairEditorSheet(
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Text(text = stringResource(R.string.fair_edit_costs), style = MaterialTheme.typography.titleLarge)
-            FairFormFields(
+            FairIdentityFields(
                 name = name,
                 onNameChange = { name = it },
                 location = location,
@@ -273,6 +280,8 @@ fun FairEditorSheet(
                 onBoothFeeChange = { boothFeeText = it },
                 travelText = travelText,
                 onTravelChange = { travelText = it },
+            )
+            FairRateFields(
                 cardFeeText = cardFeeText,
                 onCardFeeChange = { cardFeeText = it },
                 taxText = taxText,
@@ -327,7 +336,7 @@ fun FairEditorSheet(
 }
 
 @Composable
-private fun FairFormFields(
+private fun FairIdentityFields(
     name: String,
     onNameChange: (String) -> Unit,
     location: String,
@@ -336,12 +345,6 @@ private fun FairFormFields(
     onBoothFeeChange: (String) -> Unit,
     travelText: String,
     onTravelChange: (String) -> Unit,
-    cardFeeText: String,
-    onCardFeeChange: (String) -> Unit,
-    taxText: String,
-    onTaxChange: (String) -> Unit,
-    hoursText: String,
-    onHoursChange: (String) -> Unit,
 ) {
     OutlinedTextField(
         value = name,
@@ -381,6 +384,17 @@ private fun FairFormFields(
                 .testTag("input_fair_travel"),
         )
     }
+}
+
+@Composable
+private fun FairRateFields(
+    cardFeeText: String,
+    onCardFeeChange: (String) -> Unit,
+    taxText: String,
+    onTaxChange: (String) -> Unit,
+    hoursText: String,
+    onHoursChange: (String) -> Unit,
+) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         OutlinedTextField(
             value = cardFeeText,

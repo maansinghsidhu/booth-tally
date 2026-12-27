@@ -39,18 +39,6 @@ import com.northfield.boothtally.data.sync.CloudAuthState
 import com.northfield.boothtally.domain.AppTier
 import com.northfield.boothtally.ui.theme.LocalBoothExtendedColors
 
-data class SettingsActions(
-    val onOpenPaywall: () -> Unit,
-    val onToggleDebugPro: (Boolean) -> Unit,
-    val onToggleDynamicColor: (Boolean) -> Unit,
-    val onSignInGoogle: () -> Unit,
-    val onSignOut: () -> Unit,
-    val onSyncNow: () -> Unit,
-    val onExportJsonBackup: () -> Unit,
-    val onImportJsonBackup: () -> Unit,
-    val onOpenPrivacyPolicy: () -> Unit,
-)
-
 @Composable
 fun SettingsAndProScreen(
     appTier: AppTier,
@@ -133,7 +121,9 @@ private fun ProBannerCard(appTier: AppTier, onOpenPaywall: () -> Unit) {
                     .testTag("btn_open_paywall"),
             ) {
                 Text(
-                    stringResource(if (appTier == AppTier.PRO) R.string.pro_status_active else R.string.pro_upgrade_cta),
+                    stringResource(
+                        if (appTier == AppTier.PRO) R.string.pro_status_active else R.string.pro_upgrade_cta,
+                    ),
                 )
             }
         }
@@ -152,7 +142,10 @@ private fun AppearanceSettingsCard(
         border = BorderStroke(1.dp, LocalBoothExtendedColors.current.cardBorder),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
-            Text(text = stringResource(R.string.settings_appearance_title), style = MaterialTheme.typography.titleMedium)
+            Text(
+                text = stringResource(R.string.settings_appearance_title),
+                style = MaterialTheme.typography.titleMedium,
+            )
             Spacer(modifier = Modifier.height(10.dp))
             Row(
                 modifier = Modifier.fillMaxWidth(),

@@ -288,7 +288,12 @@ private fun PnlLineRow(
             .padding(vertical = 3.dp),
         horizontalArrangement = Arrangement.SpaceBetween,
     ) {
-        Text(text = label, style = MaterialTheme.typography.bodyMedium, color = labelColor, modifier = Modifier.weight(1f))
+        Text(
+            text = label,
+            style = MaterialTheme.typography.bodyMedium,
+            color = labelColor,
+            modifier = Modifier.weight(1f),
+        )
         Text(text = value, style = BoothMonoMediumStyle, color = valueColor)
     }
 }

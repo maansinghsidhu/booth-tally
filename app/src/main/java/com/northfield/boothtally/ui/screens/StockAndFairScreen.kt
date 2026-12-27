@@ -51,19 +51,6 @@ import com.northfield.boothtally.ui.theme.BoothMonoMediumStyle
 import com.northfield.boothtally.ui.theme.BoothMonoSmallStyle
 import com.northfield.boothtally.ui.theme.LocalBoothExtendedColors
 
-data class StockAndFairActions(
-    val onEditFair: () -> Unit,
-    val onNewFair: () -> Unit,
-    val onSwitchFair: () -> Unit,
-    val onAddSku: () -> Unit,
-    val onEditSku: (MakerSku) -> Unit,
-    val onRestockSku: (MakerSku) -> Unit,
-    val onRequestDeleteSku: (MakerSku) -> Unit,
-    val onPickBoothPhoto: () -> Unit,
-    val onRunAiAdvisor: () -> Unit,
-    val onOpenPaywall: () -> Unit,
-)
-
 @Composable
 fun StockAndFairScreen(
     activeEvent: MarketEvent?,

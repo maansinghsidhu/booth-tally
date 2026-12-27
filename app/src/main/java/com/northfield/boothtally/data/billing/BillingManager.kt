@@ -37,9 +37,9 @@ data class BillingUiState(
     val isConnected: Boolean = false,
     val hasPendingPurchase: Boolean = false,
     val statusMessage: String? = null,
-    val monthly: BillingCatalogItem = BillingCatalogItem(PRODUCT_MONTHLY, true, null),
-    val yearly: BillingCatalogItem = BillingCatalogItem(PRODUCT_YEARLY, true, null),
-    val lifetime: BillingCatalogItem = BillingCatalogItem(PRODUCT_LIFETIME, false, null),
+    val monthly: BillingCatalogItem = BillingCatalogItem(BillingManager.PRODUCT_MONTHLY, true, null),
+    val yearly: BillingCatalogItem = BillingCatalogItem(BillingManager.PRODUCT_YEARLY, true, null),
+    val lifetime: BillingCatalogItem = BillingCatalogItem(BillingManager.PRODUCT_LIFETIME, false, null),
 )
 
 class BillingManager(
